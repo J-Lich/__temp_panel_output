@@ -67,9 +67,291 @@
                 "filter": true
             }
         ],
-        "totalRows": 1995,
+        "totalRows": 1997,
         "data": {
             "rows": [
+                {
+                    "values": [
+                        {
+                            "value": "PAR35787"
+                        },
+                        {
+                            "display": "03-Dec-2026",
+                            "value": "2026-12-03T01:22:09.444Z"
+                        },
+                        {
+                            "value": "Kangaroo Island Landscape Board"
+                        },
+                        {
+                            "value": ""
+                        },
+                        {
+                            "value": "ki.landscapeboard@sa.gov.au"
+                        },
+                        {
+                            "value": "Image Processing for the Kangaroo Island Landscape Board"
+                        },
+                        {
+                            "value": "Research and Scientific"
+                        },
+                        {
+                            "value": "New requirement"
+                        },
+                        {
+                            "value": "Direct Approach"
+                        },
+                        {
+                            "value": "Email"
+                        },
+                        {
+                            "value": "Probable"
+                        },
+                        {
+                            "display": "01-Mar-27",
+                            "value": "2027-02-28T13:30:00Z"
+                        },
+                        {
+                            "value": "Initiating"
+                        }
+                    ],
+                    "href": "records/Activity%20Planning/35787?fromControl=Control1",
+                    "id": 35787
+                },
+                {
+                    "values": [
+                        {
+                            "value": "PAR35786"
+                        },
+                        {
+                            "display": "03-Dec-2026",
+                            "value": "2026-12-03T01:05:45.168Z"
+                        },
+                        {
+                            "value": "South Australian Ambulance Service"
+                        },
+                        {
+                            "value": "South Australian Ambulance Service"
+                        },
+                        {
+                            "value": "Health.SAASProcurementandContracts@sa.gov.au"
+                        },
+                        {
+                            "value": "Audio-visual upgrade - 205 Greenhill Road Conference Room"
+                        },
+                        {
+                            "value": "ICT Software and Technology"
+                        },
+                        {
+                            "value": "New requirement"
+                        },
+                        {
+                            "value": "Direct Approach"
+                        },
+                        {
+                            "value": "Email"
+                        },
+                        {
+                            "value": "Certain"
+                        },
+                        {
+                            "display": "03-Dec-26",
+                            "value": "2026-12-02T13:30:00Z"
+                        },
+                        {
+                            "value": "Initiating"
+                        }
+                    ],
+                    "href": "records/Activity%20Planning/35786?fromControl=Control1",
+                    "id": 35786
+                },
+                {
+                    "values": [
+                        {
+                            "value": "PAR35769"
+                        },
+                        {
+                            "display": "03-Dec-2026",
+                            "value": "2026-12-02T23:24:41.539Z"
+                        },
+                        {
+                            "value": "TAFE SA"
+                        },
+                        {
+                            "value": "Regions, Industry and Community - Education Partnerships"
+                        },
+                        {
+                            "value": "adminprocurement@tafesa.edu.au"
+                        },
+                        {
+                            "value": "ICT Equipment Hire - Short term"
+                        },
+                        {
+                            "value": ""
+                        },
+                        {
+                            "value": "New requirement"
+                        },
+                        {
+                            "value": "Limited"
+                        },
+                        {
+                            "value": "Email"
+                        },
+                        {
+                            "value": "Possible"
+                        },
+                        {
+                            "display": "30-Mar-27",
+                            "value": "2027-03-29T13:30:00Z"
+                        },
+                        {
+                            "value": "Initiating"
+                        }
+                    ],
+                    "href": "records/Activity%20Planning/35769?fromControl=Control1",
+                    "id": 35769
+                },
+                {
+                    "values": [
+                        {
+                            "value": "PAR35765"
+                        },
+                        {
+                            "display": "03-Dec-2026",
+                            "value": "2026-12-02T14:40:24.647Z"
+                        },
+                        {
+                            "value": "SA Water"
+                        },
+                        {
+                            "value": "Supply Chain"
+                        },
+                        {
+                            "value": ""
+                        },
+                        {
+                            "value": "Gate Blasting and Coating - Lock 11 Mildura"
+                        },
+                        {
+                            "value": ""
+                        },
+                        {
+                            "value": "New requirement"
+                        },
+                        {
+                            "value": "Limited"
+                        },
+                        {
+                            "value": "Email"
+                        },
+                        {
+                            "value": "Possible"
+                        },
+                        {
+                            "display": "23-Nov-26",
+                            "value": "2026-11-22T23:00:00Z"
+                        },
+                        {
+                            "value": "Released to Market"
+                        }
+                    ],
+                    "href": "records/Activity%20Planning/35765?fromControl=Control1",
+                    "id": 35765
+                },
+                {
+                    "values": [
+                        {
+                            "value": "PAR35764"
+                        },
+                        {
+                            "display": "03-Dec-2026",
+                            "value": "2026-12-02T14:40:24.393Z"
+                        },
+                        {
+                            "value": "SA Water"
+                        },
+                        {
+                            "value": "Supply Chain"
+                        },
+                        {
+                            "value": ""
+                        },
+                        {
+                            "value": "Engage a Pipeline Integrity Engineer for 12 months"
+                        },
+                        {
+                            "value": ""
+                        },
+                        {
+                            "value": "Secondary procurement process"
+                        },
+                        {
+                            "value": "Limited"
+                        },
+                        {
+                            "value": "SA Tenders and Contracts"
+                        },
+                        {
+                            "value": "Possible"
+                        },
+                        {
+                            "display": "30-Nov-26",
+                            "value": "2026-11-29T23:00:00Z"
+                        },
+                        {
+                            "value": "Released to Market"
+                        }
+                    ],
+                    "href": "records/Activity%20Planning/35764?fromControl=Control1",
+                    "id": 35764
+                },
+                {
+                    "values": [
+                        {
+                            "value": "PAR35763"
+                        },
+                        {
+                            "display": "02-Dec-2026",
+                            "value": "2026-12-02T05:55:07.899Z"
+                        },
+                        {
+                            "value": "Human Services"
+                        },
+                        {
+                            "value": "Office for the Prevention of Domestic, Family and Sexual Violence (DHS > WE > OPDFS)"
+                        },
+                        {
+                            "value": "DHSProcurementContracts@sa.gov.au"
+                        },
+                        {
+                            "value": "5 Year Aboriginal Statewide Strategy - Aboriginal-Led Consultant"
+                        },
+                        {
+                            "value": "Healthcare and Community Services"
+                        },
+                        {
+                            "value": "New requirement"
+                        },
+                        {
+                            "value": "Limited"
+                        },
+                        {
+                            "value": ""
+                        },
+                        {
+                            "value": "Almost Certain"
+                        },
+                        {
+                            "display": "22-Jan-27",
+                            "value": "2027-01-21T13:30:00Z"
+                        },
+                        {
+                            "value": "Acquisition Planning"
+                        }
+                    ],
+                    "href": "records/Activity%20Planning/35763?fromControl=Control1",
+                    "id": 35763
+                },
                 {
                     "values": [
                         {
@@ -778,6 +1060,53 @@
                 {
                     "values": [
                         {
+                            "value": "PAR35697"
+                        },
+                        {
+                            "display": "24-Nov-2026",
+                            "value": "2026-11-24T04:44:24.62Z"
+                        },
+                        {
+                            "value": "Environment and Water"
+                        },
+                        {
+                            "value": "Water and River Murray"
+                        },
+                        {
+                            "value": "DEW.Procurement@sa.gov.au"
+                        },
+                        {
+                            "value": "Floodplain/Wetland Infrastructure Condition Assessment "
+                        },
+                        {
+                            "value": "Advisory and Consultancy Services"
+                        },
+                        {
+                            "value": "New requirement"
+                        },
+                        {
+                            "value": "Open"
+                        },
+                        {
+                            "value": "SA Tenders and Contracts"
+                        },
+                        {
+                            "value": "Certain"
+                        },
+                        {
+                            "display": "15-Dec-26",
+                            "value": "2026-12-14T13:30:00Z"
+                        },
+                        {
+                            "value": "Initiating"
+                        }
+                    ],
+                    "href": "records/Activity%20Planning/35697?fromControl=Control1",
+                    "id": 35697
+                },
+                {
+                    "values": [
+                        {
                             "value": "PAR35695"
                         },
                         {
@@ -982,7 +1311,7 @@
                             "value": "Education.ProcurementUnit@sa.gov.au"
                         },
                         {
-                            "value": "Early Childhood Educational Resources - Inclusion "
+                            "value": "Inclusion Resources"
                         },
                         {
                             "value": "Advisory and Consultancy Services"
@@ -997,7 +1326,7 @@
                             "value": "Email"
                         },
                         {
-                            "value": "Certain"
+                            "value": "Almost Certain"
                         },
                         {
                             "display": "22-Feb-27",
@@ -3777,7 +4106,7 @@
                             "value": "2026-11-10T13:30:00Z"
                         },
                         {
-                            "value": "Initiating"
+                            "value": "Released to Market"
                         }
                     ],
                     "href": "records/Activity%20Planning/34569?fromControl=Control1",
@@ -6358,8 +6687,8 @@
                             "value": "Probable"
                         },
                         {
-                            "display": "25-Jan-27",
-                            "value": "2027-01-24T13:30:00Z"
+                            "display": "05-Apr-27",
+                            "value": "2027-04-04T14:30:00Z"
                         },
                         {
                             "value": "Initiating"
@@ -8435,53 +8764,6 @@
                     ],
                     "href": "records/Activity%20Planning/34261?fromControl=Control1",
                     "id": 34261
-                },
-                {
-                    "values": [
-                        {
-                            "value": "PAR34260"
-                        },
-                        {
-                            "display": "01-Oct-2026",
-                            "value": "2026-10-01T01:16:28.247Z"
-                        },
-                        {
-                            "value": "Infrastructure and Transport"
-                        },
-                        {
-                            "value": "Transport Strategy and Planning"
-                        },
-                        {
-                            "value": "DIT.sstenders@sa.gov.au"
-                        },
-                        {
-                            "value": "Provision of design services for AUKUS community access upgrades"
-                        },
-                        {
-                            "value": "Construction"
-                        },
-                        {
-                            "value": "New requirement"
-                        },
-                        {
-                            "value": "Limited"
-                        },
-                        {
-                            "value": "SA Tenders and Contracts"
-                        },
-                        {
-                            "value": "Probable"
-                        },
-                        {
-                            "display": "12-Oct-26",
-                            "value": "2026-10-11T13:30:00Z"
-                        },
-                        {
-                            "value": "Initiating"
-                        }
-                    ],
-                    "href": "records/Activity%20Planning/34260?fromControl=Control1",
-                    "id": 34260
                 },
                 {
                     "values": [
@@ -13205,26 +13487,26 @@
                             "value": "Preschool Reform Audit Program"
                         },
                         {
-                            "value": ""
+                            "value": "Advisory and Consultancy Services"
                         },
                         {
                             "value": "New requirement"
                         },
                         {
-                            "value": ""
+                            "value": "Open"
                         },
                         {
                             "value": ""
                         },
                         {
-                            "value": "Almost Certain"
+                            "value": "Probable"
                         },
                         {
                             "display": "",
                             "value": null
                         },
                         {
-                            "value": "Initiating"
+                            "value": "Acquisition Planning"
                         }
                     ],
                     "href": "records/Activity%20Planning/33812?fromControl=Control1",
@@ -13343,10 +13625,10 @@
                             "value": "Education.ProcurementUnit@sa.gov.au"
                         },
                         {
-                            "value": "Early Childhood Professional Education Resources - Resource Printing"
+                            "value": "Flying Start Professional Education Resources"
                         },
                         {
-                            "value": "Other"
+                            "value": "Community and School Services"
                         },
                         {
                             "value": "New requirement"
@@ -13361,8 +13643,8 @@
                             "value": "Possible"
                         },
                         {
-                            "display": "15-Dec-26",
-                            "value": "2026-12-14T13:30:00Z"
+                            "display": "",
+                            "value": null
                         },
                         {
                             "value": "Acquisition Planning"
@@ -13390,10 +13672,10 @@
                             "value": "Education.ProcurementUnit@sa.gov.au"
                         },
                         {
-                            "value": "Early Childhood Educational Resources - Professional Learning"
+                            "value": "Early Childhood Professional Education Resources"
                         },
                         {
-                            "value": "Other"
+                            "value": "Community and School Services"
                         },
                         {
                             "value": "New requirement"
@@ -13405,11 +13687,11 @@
                             "value": "Email"
                         },
                         {
-                            "value": "Possible"
+                            "value": ""
                         },
                         {
-                            "display": "31-Mar-27",
-                            "value": "2027-03-30T13:30:00Z"
+                            "display": "",
+                            "value": null
                         },
                         {
                             "value": "Acquisition Planning"
@@ -13437,10 +13719,10 @@
                             "value": "Education.ProcurementUnit@sa.gov.au"
                         },
                         {
-                            "value": "Early Childhood Education and Care (ECEC) Professional Learning Resources - Maximising Performance Development Cycles "
+                            "value": "Professional Educational Resources - Flying Start Program"
                         },
                         {
-                            "value": "Advisory and Consultancy Services"
+                            "value": "Community and School Services"
                         },
                         {
                             "value": "New requirement"
@@ -13455,8 +13737,8 @@
                             "value": "Possible"
                         },
                         {
-                            "display": "30-Nov-26",
-                            "value": "2026-11-29T13:30:00Z"
+                            "display": "07-Dec-26",
+                            "value": "2026-12-06T13:30:00Z"
                         },
                         {
                             "value": "Acquisition Planning"
@@ -13699,6 +13981,53 @@
                     ],
                     "href": "records/Activity%20Planning/33771?fromControl=Control1",
                     "id": 33771
+                },
+                {
+                    "values": [
+                        {
+                            "value": "PAR33770"
+                        },
+                        {
+                            "display": "19-Aug-2026",
+                            "value": "2026-08-18T23:08:22.782Z"
+                        },
+                        {
+                            "value": "Central Adelaide Local Health Network"
+                        },
+                        {
+                            "value": "Statewide Clinical Support Services (SCSS) - SA Pathology"
+                        },
+                        {
+                            "value": "Leigh.cahill@sa.gov.au"
+                        },
+                        {
+                            "value": "Automated Chemistry Analysers, consumables, maintenance and software for SA Pathology"
+                        },
+                        {
+                            "value": "Healthcare and Community Services"
+                        },
+                        {
+                            "value": "Recompete expiring contract"
+                        },
+                        {
+                            "value": "Direct Approach"
+                        },
+                        {
+                            "value": "Email"
+                        },
+                        {
+                            "value": "Almost Certain"
+                        },
+                        {
+                            "display": "26-Jan-27",
+                            "value": "2027-01-25T13:30:00Z"
+                        },
+                        {
+                            "value": "Initiating"
+                        }
+                    ],
+                    "href": "records/Activity%20Planning/33770?fromControl=Control1",
+                    "id": 33770
                 },
                 {
                     "values": [
@@ -14800,7 +15129,7 @@
                             "value": "Education.ProcurementUnit@sa.gov.au"
                         },
                         {
-                            "value": "Inclusion Information Phone Line"
+                            "value": "OECD - Inclusion Information Phone Line"
                         },
                         {
                             "value": "Healthcare and Community Services"
@@ -14818,8 +15147,8 @@
                             "value": "Possible"
                         },
                         {
-                            "display": "01-Dec-26",
-                            "value": "2026-11-30T13:30:00Z"
+                            "display": "30-Nov-26",
+                            "value": "2026-11-29T13:30:00Z"
                         },
                         {
                             "value": "Acquisition Planning"
@@ -15292,7 +15621,7 @@
                             "value": "2026-11-30T13:30:00Z"
                         },
                         {
-                            "value": "Acquisition Planning"
+                            "value": "Released to Market"
                         }
                     ],
                     "href": "records/Activity%20Planning/31701?fromControl=Control1",
@@ -15617,8 +15946,8 @@
                             "value": "Almost Certain"
                         },
                         {
-                            "display": "11-Nov-26",
-                            "value": "2026-11-10T13:30:00Z"
+                            "display": "02-Mar-27",
+                            "value": "2027-03-01T13:30:00Z"
                         },
                         {
                             "value": "Initiating"
@@ -21505,53 +21834,6 @@
                 {
                     "values": [
                         {
-                            "value": "PAR30902"
-                        },
-                        {
-                            "display": "26-Jun-2026",
-                            "value": "2026-06-26T06:20:22.05Z"
-                        },
-                        {
-                            "value": "Education"
-                        },
-                        {
-                            "value": "Curriculum and Learning"
-                        },
-                        {
-                            "value": "Education.ProcurementUnit@sa.gov.au"
-                        },
-                        {
-                            "value": "Media Literacy Program"
-                        },
-                        {
-                            "value": "ICT Software and Technology"
-                        },
-                        {
-                            "value": "New requirement"
-                        },
-                        {
-                            "value": "Direct Approach"
-                        },
-                        {
-                            "value": "Email"
-                        },
-                        {
-                            "value": "Certain"
-                        },
-                        {
-                            "display": "07-Sep-26",
-                            "value": "2026-09-06T14:30:00Z"
-                        },
-                        {
-                            "value": "Released to Market"
-                        }
-                    ],
-                    "href": "records/Activity%20Planning/30902?fromControl=Control1",
-                    "id": 30902
-                },
-                {
-                    "values": [
-                        {
                             "value": "PAR30901"
                         },
                         {
@@ -23287,288 +23569,6 @@
                     ],
                     "href": "records/Activity%20Planning/15556?fromControl=Control1",
                     "id": 15556
-                },
-                {
-                    "values": [
-                        {
-                            "value": "PAR15555"
-                        },
-                        {
-                            "display": "25-Jun-2026",
-                            "value": "2026-06-25T05:01:13.396Z"
-                        },
-                        {
-                            "value": "Education"
-                        },
-                        {
-                            "value": "Information and Communication Technology Services"
-                        },
-                        {
-                            "value": "Education.ProcurementUnit@sa.gov.au"
-                        },
-                        {
-                            "value": "Corporate AV upgrade - Core 31 Flinders St only"
-                        },
-                        {
-                            "value": "ICT Software and Technology"
-                        },
-                        {
-                            "value": "New requirement"
-                        },
-                        {
-                            "value": "Limited"
-                        },
-                        {
-                            "value": "SA Tenders and Contracts"
-                        },
-                        {
-                            "value": "Possible"
-                        },
-                        {
-                            "display": "01-Feb-27",
-                            "value": "2027-01-31T13:30:00Z"
-                        },
-                        {
-                            "value": "Initiating"
-                        }
-                    ],
-                    "href": "records/Activity%20Planning/15555?fromControl=Control1",
-                    "id": 15555
-                },
-                {
-                    "values": [
-                        {
-                            "value": "PAR15554"
-                        },
-                        {
-                            "display": "25-Jun-2026",
-                            "value": "2026-06-25T05:01:13.348Z"
-                        },
-                        {
-                            "value": "Education"
-                        },
-                        {
-                            "value": "Information and Communication Technology Services"
-                        },
-                        {
-                            "value": "Education.ProcurementUnit@sa.gov.au"
-                        },
-                        {
-                            "value": "BAU End User Compute Device Purchase 2028"
-                        },
-                        {
-                            "value": "ICT Software and Technology"
-                        },
-                        {
-                            "value": "Secondary procurement process"
-                        },
-                        {
-                            "value": "Limited"
-                        },
-                        {
-                            "value": "SA Tenders and Contracts"
-                        },
-                        {
-                            "value": "Almost Certain"
-                        },
-                        {
-                            "display": "01-Jan-28",
-                            "value": "2027-12-31T13:30:00Z"
-                        },
-                        {
-                            "value": "Initiating"
-                        }
-                    ],
-                    "href": "records/Activity%20Planning/15554?fromControl=Control1",
-                    "id": 15554
-                },
-                {
-                    "values": [
-                        {
-                            "value": "PAR15553"
-                        },
-                        {
-                            "display": "25-Jun-2026",
-                            "value": "2026-06-25T05:01:13.302Z"
-                        },
-                        {
-                            "value": "Education"
-                        },
-                        {
-                            "value": "Information and Communication Technology Services"
-                        },
-                        {
-                            "value": "Education.ProcurementUnit@sa.gov.au"
-                        },
-                        {
-                            "value": "BAU End User Compute Device Purchase 2027"
-                        },
-                        {
-                            "value": "ICT Software and Technology"
-                        },
-                        {
-                            "value": "Secondary procurement process"
-                        },
-                        {
-                            "value": "Limited"
-                        },
-                        {
-                            "value": "SA Tenders and Contracts"
-                        },
-                        {
-                            "value": "Almost Certain"
-                        },
-                        {
-                            "display": "01-Jan-27",
-                            "value": "2026-12-31T13:30:00Z"
-                        },
-                        {
-                            "value": "Initiating"
-                        }
-                    ],
-                    "href": "records/Activity%20Planning/15553?fromControl=Control1",
-                    "id": 15553
-                },
-                {
-                    "values": [
-                        {
-                            "value": "PAR15552"
-                        },
-                        {
-                            "display": "25-Jun-2026",
-                            "value": "2026-06-25T05:01:13.257Z"
-                        },
-                        {
-                            "value": "Education"
-                        },
-                        {
-                            "value": "Information and Communication Technology Services"
-                        },
-                        {
-                            "value": "Education.ProcurementUnit@sa.gov.au"
-                        },
-                        {
-                            "value": "BAU Telco Device Purchase 2028"
-                        },
-                        {
-                            "value": "ICT Software and Technology"
-                        },
-                        {
-                            "value": "Secondary procurement process"
-                        },
-                        {
-                            "value": "Limited"
-                        },
-                        {
-                            "value": "SA Tenders and Contracts"
-                        },
-                        {
-                            "value": "Almost Certain"
-                        },
-                        {
-                            "display": "01-Jan-28",
-                            "value": "2027-12-31T13:30:00Z"
-                        },
-                        {
-                            "value": "Initiating"
-                        }
-                    ],
-                    "href": "records/Activity%20Planning/15552?fromControl=Control1",
-                    "id": 15552
-                },
-                {
-                    "values": [
-                        {
-                            "value": "PAR15551"
-                        },
-                        {
-                            "display": "25-Jun-2026",
-                            "value": "2026-06-25T05:01:13.205Z"
-                        },
-                        {
-                            "value": "Education"
-                        },
-                        {
-                            "value": "Information and Communication Technology Services"
-                        },
-                        {
-                            "value": "Education.ProcurementUnit@sa.gov.au"
-                        },
-                        {
-                            "value": "BAU Telco Device Purchase 2027"
-                        },
-                        {
-                            "value": "ICT Software and Technology"
-                        },
-                        {
-                            "value": "Secondary procurement process"
-                        },
-                        {
-                            "value": "Limited"
-                        },
-                        {
-                            "value": "SA Tenders and Contracts"
-                        },
-                        {
-                            "value": "Almost Certain"
-                        },
-                        {
-                            "display": "31-Jan-27",
-                            "value": "2027-01-30T13:30:00Z"
-                        },
-                        {
-                            "value": "Initiating"
-                        }
-                    ],
-                    "href": "records/Activity%20Planning/15551?fromControl=Control1",
-                    "id": 15551
-                },
-                {
-                    "values": [
-                        {
-                            "value": "PAR15550"
-                        },
-                        {
-                            "display": "25-Jun-2026",
-                            "value": "2026-06-25T05:01:13.163Z"
-                        },
-                        {
-                            "value": "Education"
-                        },
-                        {
-                            "value": "Information and Communication Technology Services"
-                        },
-                        {
-                            "value": "Education.ProcurementUnit@sa.gov.au"
-                        },
-                        {
-                            "value": "PC Refresh Computer Device Purchase 2028"
-                        },
-                        {
-                            "value": "ICT Software and Technology"
-                        },
-                        {
-                            "value": "Secondary procurement process"
-                        },
-                        {
-                            "value": "Limited"
-                        },
-                        {
-                            "value": "SA Tenders and Contracts"
-                        },
-                        {
-                            "value": "Almost Certain"
-                        },
-                        {
-                            "display": "01-Jan-28",
-                            "value": "2027-12-31T13:30:00Z"
-                        },
-                        {
-                            "value": "Initiating"
-                        }
-                    ],
-                    "href": "records/Activity%20Planning/15550?fromControl=Control1",
-                    "id": 15550
                 }
             ],
             "aggregates": []
