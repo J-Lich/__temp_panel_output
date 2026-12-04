@@ -67,9 +67,56 @@
                 "filter": true
             }
         ],
-        "totalRows": 1997,
+        "totalRows": 1996,
         "data": {
             "rows": [
+                {
+                    "values": [
+                        {
+                            "value": "PAR35790"
+                        },
+                        {
+                            "display": "04-Dec-2026",
+                            "value": "2026-12-03T22:54:13.947Z"
+                        },
+                        {
+                            "value": "Central Adelaide Local Health Network"
+                        },
+                        {
+                            "value": "SA Pathology"
+                        },
+                        {
+                            "value": "tim.jones@sa.gov.au"
+                        },
+                        {
+                            "value": "Supply SaaS Middleware Solution for Point of Care Instruments for SA Pathology"
+                        },
+                        {
+                            "value": "ICT Software and Technology"
+                        },
+                        {
+                            "value": "New requirement"
+                        },
+                        {
+                            "value": "Open"
+                        },
+                        {
+                            "value": "SA Tenders and Contracts"
+                        },
+                        {
+                            "value": "Almost Certain"
+                        },
+                        {
+                            "display": "28-Feb-27",
+                            "value": "2027-02-27T13:30:00Z"
+                        },
+                        {
+                            "value": "Initiating"
+                        }
+                    ],
+                    "href": "records/Activity%20Planning/35790?fromControl=Control1",
+                    "id": 35790
+                },
                 {
                     "values": [
                         {
@@ -680,6 +727,53 @@
                     ],
                     "href": "records/Activity%20Planning/35734?fromControl=Control1",
                     "id": 35734
+                },
+                {
+                    "values": [
+                        {
+                            "value": "PAR35733"
+                        },
+                        {
+                            "display": "27-Nov-2026",
+                            "value": "2026-11-27T04:40:43.475Z"
+                        },
+                        {
+                            "value": "South Australian Tourism Commission"
+                        },
+                        {
+                            "value": "Events South Australia"
+                        },
+                        {
+                            "value": "procurement2@sa.gov.au"
+                        },
+                        {
+                            "value": "2028-2031 TDU Accommodation Services"
+                        },
+                        {
+                            "value": "Travel and accommodation"
+                        },
+                        {
+                            "value": "Recompete expiring contract"
+                        },
+                        {
+                            "value": "Open"
+                        },
+                        {
+                            "value": "SA Tenders and Contracts"
+                        },
+                        {
+                            "value": "Possible"
+                        },
+                        {
+                            "display": "07-Feb-27",
+                            "value": "2027-02-06T13:30:00Z"
+                        },
+                        {
+                            "value": "Acquisition Planning"
+                        }
+                    ],
+                    "href": "records/Activity%20Planning/35733?fromControl=Control1",
+                    "id": 35733
                 },
                 {
                     "values": [
@@ -1479,6 +1573,53 @@
                     ],
                     "href": "records/Activity%20Planning/35667?fromControl=Control1",
                     "id": 35667
+                },
+                {
+                    "values": [
+                        {
+                            "value": "PAR35660"
+                        },
+                        {
+                            "display": "20-Nov-2026",
+                            "value": "2026-11-20T01:28:36.961Z"
+                        },
+                        {
+                            "value": "Renewal SA"
+                        },
+                        {
+                            "value": "Residential Project Delivery and Assets - Residential Growth"
+                        },
+                        {
+                            "value": "bradley.power@sa.gov.au"
+                        },
+                        {
+                            "value": "Seaton stage 3 \u2013 AGI O&M Services Recoverable Gas Works Agreement NEP-6698 "
+                        },
+                        {
+                            "value": "Energy and Fuels"
+                        },
+                        {
+                            "value": "New requirement"
+                        },
+                        {
+                            "value": "Direct Approach"
+                        },
+                        {
+                            "value": "Email"
+                        },
+                        {
+                            "value": "Almost Certain"
+                        },
+                        {
+                            "display": "02-Dec-26",
+                            "value": "2026-12-01T13:30:00Z"
+                        },
+                        {
+                            "value": "Initiating"
+                        }
+                    ],
+                    "href": "records/Activity%20Planning/35660?fromControl=Control1",
+                    "id": 35660
                 },
                 {
                     "values": [
@@ -4619,8 +4760,8 @@
                             "value": "Possible"
                         },
                         {
-                            "display": "31-Mar-27",
-                            "value": "2027-03-30T13:30:00Z"
+                            "display": "01-Dec-28",
+                            "value": "2028-11-30T13:30:00Z"
                         },
                         {
                             "value": "Initiating"
@@ -16304,7 +16445,7 @@
                             "value": "Education.ProcurementUnit@sa.gov.au"
                         },
                         {
-                            "value": "Evaluation of the Aboriginal Early Childhood Strategy Initiatives "
+                            "value": "Aboriginal Early Childhood Strategy Initiatives Evaluation "
                         },
                         {
                             "value": ""
@@ -17266,7 +17407,7 @@
                             "value": "2026-11-12T13:30:00Z"
                         },
                         {
-                            "value": "Initiating"
+                            "value": "Released to Market"
                         }
                     ],
                     "href": "records/Activity%20Planning/31549?fromControl=Control1",
@@ -17322,53 +17463,6 @@
                 {
                     "values": [
                         {
-                            "value": "PAR31524"
-                        },
-                        {
-                            "display": "22-Jul-2026",
-                            "value": "2026-07-22T05:48:50.343Z"
-                        },
-                        {
-                            "value": "Procurement SA"
-                        },
-                        {
-                            "value": ""
-                        },
-                        {
-                            "value": "procurement@sa.gov.au"
-                        },
-                        {
-                            "value": "Design and Build Procurement Activity and Reporting System Solution - TO BE CANCELLED AND REPLACED BY PAR14115"
-                        },
-                        {
-                            "value": "ICT Software and Technology"
-                        },
-                        {
-                            "value": "Recompete expiring contract"
-                        },
-                        {
-                            "value": "Open"
-                        },
-                        {
-                            "value": "SA Tenders and Contracts"
-                        },
-                        {
-                            "value": "Possible"
-                        },
-                        {
-                            "display": "10-May-27",
-                            "value": "2027-05-09T14:30:00Z"
-                        },
-                        {
-                            "value": "Initiating"
-                        }
-                    ],
-                    "href": "records/Activity%20Planning/31524?fromControl=Control1",
-                    "id": 31524
-                },
-                {
-                    "values": [
-                        {
                             "value": "PAR31523"
                         },
                         {
@@ -17412,100 +17506,6 @@
                     ],
                     "href": "records/Activity%20Planning/31523?fromControl=Control1",
                     "id": 31523
-                },
-                {
-                    "values": [
-                        {
-                            "value": "PAR31522"
-                        },
-                        {
-                            "display": "22-Jul-2026",
-                            "value": "2026-07-22T05:06:40.43Z"
-                        },
-                        {
-                            "value": "Procurement SA"
-                        },
-                        {
-                            "value": ""
-                        },
-                        {
-                            "value": "procurement@sa.gov.au"
-                        },
-                        {
-                            "value": "OIA CRM and IPP form - TO BE CANCELLED AND REPLACED BY PAR14115"
-                        },
-                        {
-                            "value": "ICT Software and Technology"
-                        },
-                        {
-                            "value": "New requirement"
-                        },
-                        {
-                            "value": "Open"
-                        },
-                        {
-                            "value": "SA Tenders and Contracts"
-                        },
-                        {
-                            "value": "Possible"
-                        },
-                        {
-                            "display": "08-Mar-27",
-                            "value": "2027-03-07T13:30:00Z"
-                        },
-                        {
-                            "value": "Initiating"
-                        }
-                    ],
-                    "href": "records/Activity%20Planning/31522?fromControl=Control1",
-                    "id": 31522
-                },
-                {
-                    "values": [
-                        {
-                            "value": "PAR31518"
-                        },
-                        {
-                            "display": "22-Jul-2026",
-                            "value": "2026-07-21T22:07:02.744Z"
-                        },
-                        {
-                            "value": "Housing and Urban Development"
-                        },
-                        {
-                            "value": "Outback Communities Authority"
-                        },
-                        {
-                            "value": "Dhud.Procurement@sa.gov.au "
-                        },
-                        {
-                            "value": "Town Planning for Six SA Outback Communities "
-                        },
-                        {
-                            "value": "Other"
-                        },
-                        {
-                            "value": "New requirement"
-                        },
-                        {
-                            "value": "Open"
-                        },
-                        {
-                            "value": "SA Tenders and Contracts"
-                        },
-                        {
-                            "value": "Certain"
-                        },
-                        {
-                            "display": "06-Nov-26",
-                            "value": "2026-11-05T13:30:00Z"
-                        },
-                        {
-                            "value": "Released to Market"
-                        }
-                    ],
-                    "href": "records/Activity%20Planning/31518?fromControl=Control1",
-                    "id": 31518
                 },
                 {
                     "values": [
@@ -20449,7 +20449,7 @@
                             "value": "New requirement"
                         },
                         {
-                            "value": "Open"
+                            "value": "Limited"
                         },
                         {
                             "value": "SA Tenders and Contracts"
@@ -20462,7 +20462,7 @@
                             "value": "2026-11-29T13:30:00Z"
                         },
                         {
-                            "value": "Acquisition Planning"
+                            "value": "Released to Market"
                         }
                     ],
                     "href": "records/Activity%20Planning/30953?fromControl=Control1",
