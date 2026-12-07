@@ -67,9 +67,103 @@
                 "filter": true
             }
         ],
-        "totalRows": 1996,
+        "totalRows": 2009,
         "data": {
             "rows": [
+                {
+                    "values": [
+                        {
+                            "value": "PAR35811"
+                        },
+                        {
+                            "display": "07-Dec-2026",
+                            "value": "2026-12-07T05:39:12.518Z"
+                        },
+                        {
+                            "value": "Housing and Urban Development"
+                        },
+                        {
+                            "value": "Northern Park Lands Trust"
+                        },
+                        {
+                            "value": "DHUD.Procurement@sa.gov.au"
+                        },
+                        {
+                            "value": "NPLT Restoration Works for Sites 1, 2 and 4"
+                        },
+                        {
+                            "value": "Environmental"
+                        },
+                        {
+                            "value": "New requirement"
+                        },
+                        {
+                            "value": "Limited"
+                        },
+                        {
+                            "value": "SA Tenders and Contracts"
+                        },
+                        {
+                            "value": "Possible"
+                        },
+                        {
+                            "display": "08-Mar-27",
+                            "value": "2027-03-07T13:30:00Z"
+                        },
+                        {
+                            "value": "Initiating"
+                        }
+                    ],
+                    "href": "records/Activity%20Planning/35811?fromControl=Control1",
+                    "id": 35811
+                },
+                {
+                    "values": [
+                        {
+                            "value": "PAR35807"
+                        },
+                        {
+                            "display": "07-Dec-2026",
+                            "value": "2026-12-07T01:53:06.732Z"
+                        },
+                        {
+                            "value": "Correctional Services"
+                        },
+                        {
+                            "value": "Statewide Operations"
+                        },
+                        {
+                            "value": "DCSProcurement@sa.gov.au"
+                        },
+                        {
+                            "value": "Mattresses and pillows"
+                        },
+                        {
+                            "value": "Other"
+                        },
+                        {
+                            "value": "Recompete expiring contract"
+                        },
+                        {
+                            "value": "Open"
+                        },
+                        {
+                            "value": "SA Tenders and Contracts"
+                        },
+                        {
+                            "value": "Almost Certain"
+                        },
+                        {
+                            "display": "22-Jan-27",
+                            "value": "2027-01-21T13:30:00Z"
+                        },
+                        {
+                            "value": "Acquisition Planning"
+                        }
+                    ],
+                    "href": "records/Activity%20Planning/35807?fromControl=Control1",
+                    "id": 35807
+                },
                 {
                     "values": [
                         {
@@ -261,6 +355,711 @@
                 {
                     "values": [
                         {
+                            "value": "PAR35785"
+                        },
+                        {
+                            "display": "03-Dec-2026",
+                            "value": "2026-12-03T00:13:24.555Z"
+                        },
+                        {
+                            "value": "TAFE SA"
+                        },
+                        {
+                            "value": "Operations - Infrastructure & Supply Chain "
+                        },
+                        {
+                            "value": "adminprocurement@tafesa.edu.au"
+                        },
+                        {
+                            "value": "Campus Compliance & Building Risk Program (Construction)\n"
+                        },
+                        {
+                            "value": "Construction"
+                        },
+                        {
+                            "value": "New requirement"
+                        },
+                        {
+                            "value": "Open"
+                        },
+                        {
+                            "value": "SA Tenders and Contracts"
+                        },
+                        {
+                            "value": "Possible"
+                        },
+                        {
+                            "display": "30-Sep-27",
+                            "value": "2027-09-29T14:30:00Z"
+                        },
+                        {
+                            "value": "Initiating"
+                        }
+                    ],
+                    "href": "records/Activity%20Planning/35785?fromControl=Control1",
+                    "id": 35785
+                },
+                {
+                    "values": [
+                        {
+                            "value": "PAR35784"
+                        },
+                        {
+                            "display": "03-Dec-2026",
+                            "value": "2026-12-03T00:11:27.647Z"
+                        },
+                        {
+                            "value": "TAFE SA"
+                        },
+                        {
+                            "value": "Operations - Infrastructure & Supply Chain "
+                        },
+                        {
+                            "value": "adminprocurement@tafesa.edu.au"
+                        },
+                        {
+                            "value": "Campus Compliance & Building Risk Program   (LPSC)\n"
+                        },
+                        {
+                            "value": "Facilities and Building Management"
+                        },
+                        {
+                            "value": "New requirement"
+                        },
+                        {
+                            "value": "Open"
+                        },
+                        {
+                            "value": "SA Tenders and Contracts"
+                        },
+                        {
+                            "value": "Possible"
+                        },
+                        {
+                            "display": "30-Sep-27",
+                            "value": "2027-09-29T14:30:00Z"
+                        },
+                        {
+                            "value": "Initiating"
+                        }
+                    ],
+                    "href": "records/Activity%20Planning/35784?fromControl=Control1",
+                    "id": 35784
+                },
+                {
+                    "values": [
+                        {
+                            "value": "PAR35783"
+                        },
+                        {
+                            "display": "03-Dec-2026",
+                            "value": "2026-12-03T00:09:31.43Z"
+                        },
+                        {
+                            "value": "TAFE SA"
+                        },
+                        {
+                            "value": "Operations - Infrastructure & Supply Chain "
+                        },
+                        {
+                            "value": "adminprocurement@tafesa.edu.au"
+                        },
+                        {
+                            "value": "Campus Compliance & Building Risk Program (Cost Manager)"
+                        },
+                        {
+                            "value": "Facilities and Building Management"
+                        },
+                        {
+                            "value": "New requirement"
+                        },
+                        {
+                            "value": "Open"
+                        },
+                        {
+                            "value": "SA Tenders and Contracts"
+                        },
+                        {
+                            "value": "Possible"
+                        },
+                        {
+                            "display": "30-Sep-27",
+                            "value": "2027-09-29T14:30:00Z"
+                        },
+                        {
+                            "value": "Initiating"
+                        }
+                    ],
+                    "href": "records/Activity%20Planning/35783?fromControl=Control1",
+                    "id": 35783
+                },
+                {
+                    "values": [
+                        {
+                            "value": "PAR35782"
+                        },
+                        {
+                            "display": "03-Dec-2026",
+                            "value": "2026-12-03T00:06:57.138Z"
+                        },
+                        {
+                            "value": "TAFE SA"
+                        },
+                        {
+                            "value": "Operations - Infrastructure & Supply Chain "
+                        },
+                        {
+                            "value": "adminprocurement@tafesa.edu.au"
+                        },
+                        {
+                            "value": "Campus Security Systems Program  (Construction)\n"
+                        },
+                        {
+                            "value": "Construction"
+                        },
+                        {
+                            "value": "New requirement"
+                        },
+                        {
+                            "value": "Open"
+                        },
+                        {
+                            "value": "SA Tenders and Contracts"
+                        },
+                        {
+                            "value": "Possible"
+                        },
+                        {
+                            "display": "30-Sep-27",
+                            "value": "2027-09-29T14:30:00Z"
+                        },
+                        {
+                            "value": "Initiating"
+                        }
+                    ],
+                    "href": "records/Activity%20Planning/35782?fromControl=Control1",
+                    "id": 35782
+                },
+                {
+                    "values": [
+                        {
+                            "value": "PAR35781"
+                        },
+                        {
+                            "display": "03-Dec-2026",
+                            "value": "2026-12-03T00:04:56.462Z"
+                        },
+                        {
+                            "value": "TAFE SA"
+                        },
+                        {
+                            "value": "Operations - Infrastructure & Supply Chain "
+                        },
+                        {
+                            "value": "adminprocurement@tafesa.edu.au"
+                        },
+                        {
+                            "value": "Campus Security Systems Program  (LPSC)"
+                        },
+                        {
+                            "value": "Facilities and Building Management"
+                        },
+                        {
+                            "value": "New requirement"
+                        },
+                        {
+                            "value": "Open"
+                        },
+                        {
+                            "value": "SA Tenders and Contracts"
+                        },
+                        {
+                            "value": "Possible"
+                        },
+                        {
+                            "display": "30-Sep-27",
+                            "value": "2027-09-29T14:30:00Z"
+                        },
+                        {
+                            "value": "Initiating"
+                        }
+                    ],
+                    "href": "records/Activity%20Planning/35781?fromControl=Control1",
+                    "id": 35781
+                },
+                {
+                    "values": [
+                        {
+                            "value": "PAR35780"
+                        },
+                        {
+                            "display": "03-Dec-2026",
+                            "value": "2026-12-03T00:02:56.933Z"
+                        },
+                        {
+                            "value": "TAFE SA"
+                        },
+                        {
+                            "value": "Operations - Infrastructure & Supply Chain "
+                        },
+                        {
+                            "value": "adminprocurement@tafesa.edu.au"
+                        },
+                        {
+                            "value": "Campus Security Systems Program  (Cost Manager)\n"
+                        },
+                        {
+                            "value": "Facilities and Building Management"
+                        },
+                        {
+                            "value": "New requirement"
+                        },
+                        {
+                            "value": "Open"
+                        },
+                        {
+                            "value": "SA Tenders and Contracts"
+                        },
+                        {
+                            "value": "Possible"
+                        },
+                        {
+                            "display": "30-Sep-27",
+                            "value": "2027-09-29T14:30:00Z"
+                        },
+                        {
+                            "value": "Initiating"
+                        }
+                    ],
+                    "href": "records/Activity%20Planning/35780?fromControl=Control1",
+                    "id": 35780
+                },
+                {
+                    "values": [
+                        {
+                            "value": "PAR35779"
+                        },
+                        {
+                            "display": "03-Dec-2026",
+                            "value": "2026-12-03T00:00:09.638Z"
+                        },
+                        {
+                            "value": "TAFE SA"
+                        },
+                        {
+                            "value": "Operations - Infrastructure & Supply Chain "
+                        },
+                        {
+                            "value": "adminprocurement@tafesa.edu.au"
+                        },
+                        {
+                            "value": "Campus Fire & Life Safety Systems Program (Construction)"
+                        },
+                        {
+                            "value": "Construction"
+                        },
+                        {
+                            "value": "New requirement"
+                        },
+                        {
+                            "value": "Open"
+                        },
+                        {
+                            "value": "SA Tenders and Contracts"
+                        },
+                        {
+                            "value": "Possible"
+                        },
+                        {
+                            "display": "30-Sep-27",
+                            "value": "2027-09-29T14:30:00Z"
+                        },
+                        {
+                            "value": "Initiating"
+                        }
+                    ],
+                    "href": "records/Activity%20Planning/35779?fromControl=Control1",
+                    "id": 35779
+                },
+                {
+                    "values": [
+                        {
+                            "value": "PAR35777"
+                        },
+                        {
+                            "display": "03-Dec-2026",
+                            "value": "2026-12-02T23:50:35.055Z"
+                        },
+                        {
+                            "value": "TAFE SA"
+                        },
+                        {
+                            "value": "Operations - Infrastructure & Supply Chain "
+                        },
+                        {
+                            "value": "adminprocurement@tafesa.edu.au"
+                        },
+                        {
+                            "value": "Campus Fire & Life Safety Systems Program  (LPSC)"
+                        },
+                        {
+                            "value": "Facilities and Building Management"
+                        },
+                        {
+                            "value": "New requirement"
+                        },
+                        {
+                            "value": "Open"
+                        },
+                        {
+                            "value": "SA Tenders and Contracts"
+                        },
+                        {
+                            "value": "Possible"
+                        },
+                        {
+                            "display": "30-Sep-27",
+                            "value": "2027-09-29T14:30:00Z"
+                        },
+                        {
+                            "value": "Initiating"
+                        }
+                    ],
+                    "href": "records/Activity%20Planning/35777?fromControl=Control1",
+                    "id": 35777
+                },
+                {
+                    "values": [
+                        {
+                            "value": "PAR35776"
+                        },
+                        {
+                            "display": "03-Dec-2026",
+                            "value": "2026-12-02T23:46:47.38Z"
+                        },
+                        {
+                            "value": "TAFE SA"
+                        },
+                        {
+                            "value": "Operations - Infrastructure & Supply Chain "
+                        },
+                        {
+                            "value": "adminprocurement@tafesa.edu.au"
+                        },
+                        {
+                            "value": "Campus Fire & Life Safety Systems Program (Cost Manager)\n"
+                        },
+                        {
+                            "value": "Facilities and Building Management"
+                        },
+                        {
+                            "value": "New requirement"
+                        },
+                        {
+                            "value": "Open"
+                        },
+                        {
+                            "value": "SA Tenders and Contracts"
+                        },
+                        {
+                            "value": "Possible"
+                        },
+                        {
+                            "display": "30-Sep-27",
+                            "value": "2027-09-29T14:30:00Z"
+                        },
+                        {
+                            "value": "Initiating"
+                        }
+                    ],
+                    "href": "records/Activity%20Planning/35776?fromControl=Control1",
+                    "id": 35776
+                },
+                {
+                    "values": [
+                        {
+                            "value": "PAR35775"
+                        },
+                        {
+                            "display": "03-Dec-2026",
+                            "value": "2026-12-02T23:44:31.426Z"
+                        },
+                        {
+                            "value": "TAFE SA"
+                        },
+                        {
+                            "value": "Operations - Infrastructure & Supply Chain "
+                        },
+                        {
+                            "value": "adminprocurement@tafesa.edu.au"
+                        },
+                        {
+                            "value": "Campus Electrical Infrastructure Program (Construction)"
+                        },
+                        {
+                            "value": "Construction"
+                        },
+                        {
+                            "value": "New requirement"
+                        },
+                        {
+                            "value": "Open"
+                        },
+                        {
+                            "value": "SA Tenders and Contracts"
+                        },
+                        {
+                            "value": "Possible"
+                        },
+                        {
+                            "display": "30-Sep-27",
+                            "value": "2027-09-29T14:30:00Z"
+                        },
+                        {
+                            "value": "Initiating"
+                        }
+                    ],
+                    "href": "records/Activity%20Planning/35775?fromControl=Control1",
+                    "id": 35775
+                },
+                {
+                    "values": [
+                        {
+                            "value": "PAR35774"
+                        },
+                        {
+                            "display": "03-Dec-2026",
+                            "value": "2026-12-02T23:42:22.56Z"
+                        },
+                        {
+                            "value": "TAFE SA"
+                        },
+                        {
+                            "value": "Operations - Infrastructure & Supply Chain "
+                        },
+                        {
+                            "value": "adminprocurement@tafesa.edu.au"
+                        },
+                        {
+                            "value": "Campus Electrical Infrastructure Program (LPSC)"
+                        },
+                        {
+                            "value": "Facilities and Building Management"
+                        },
+                        {
+                            "value": "New requirement"
+                        },
+                        {
+                            "value": "Open"
+                        },
+                        {
+                            "value": "SA Tenders and Contracts"
+                        },
+                        {
+                            "value": "Possible"
+                        },
+                        {
+                            "display": "30-Sep-27",
+                            "value": "2027-09-29T14:30:00Z"
+                        },
+                        {
+                            "value": "Initiating"
+                        }
+                    ],
+                    "href": "records/Activity%20Planning/35774?fromControl=Control1",
+                    "id": 35774
+                },
+                {
+                    "values": [
+                        {
+                            "value": "PAR35773"
+                        },
+                        {
+                            "display": "03-Dec-2026",
+                            "value": "2026-12-02T23:39:38.652Z"
+                        },
+                        {
+                            "value": "TAFE SA"
+                        },
+                        {
+                            "value": "Operations - Infrastructure & Supply Chain "
+                        },
+                        {
+                            "value": "adminprocurement@tafesa.edu.au"
+                        },
+                        {
+                            "value": "Campus Electrical Infrastructure Program (Cost Manager)"
+                        },
+                        {
+                            "value": "Facilities and Building Management"
+                        },
+                        {
+                            "value": "New requirement"
+                        },
+                        {
+                            "value": "Open"
+                        },
+                        {
+                            "value": "SA Tenders and Contracts"
+                        },
+                        {
+                            "value": "Possible"
+                        },
+                        {
+                            "display": "30-Sep-27",
+                            "value": "2027-09-29T14:30:00Z"
+                        },
+                        {
+                            "value": "Initiating"
+                        }
+                    ],
+                    "href": "records/Activity%20Planning/35773?fromControl=Control1",
+                    "id": 35773
+                },
+                {
+                    "values": [
+                        {
+                            "value": "PAR35772"
+                        },
+                        {
+                            "display": "03-Dec-2026",
+                            "value": "2026-12-02T23:36:54.575Z"
+                        },
+                        {
+                            "value": "TAFE SA"
+                        },
+                        {
+                            "value": "Operations - Infrastructure & Supply Chain "
+                        },
+                        {
+                            "value": "adminprocurement@tafesa.edu.au"
+                        },
+                        {
+                            "value": "Campus HVAC & Mechanical Systems (Construction)\n"
+                        },
+                        {
+                            "value": "Construction"
+                        },
+                        {
+                            "value": "New requirement"
+                        },
+                        {
+                            "value": "Open"
+                        },
+                        {
+                            "value": "SA Tenders and Contracts"
+                        },
+                        {
+                            "value": "Possible"
+                        },
+                        {
+                            "display": "30-Sep-27",
+                            "value": "2027-09-29T14:30:00Z"
+                        },
+                        {
+                            "value": "Initiating"
+                        }
+                    ],
+                    "href": "records/Activity%20Planning/35772?fromControl=Control1",
+                    "id": 35772
+                },
+                {
+                    "values": [
+                        {
+                            "value": "PAR35771"
+                        },
+                        {
+                            "display": "03-Dec-2026",
+                            "value": "2026-12-02T23:34:18.329Z"
+                        },
+                        {
+                            "value": "TAFE SA"
+                        },
+                        {
+                            "value": "Operations - Infrastructure & Supply Chain "
+                        },
+                        {
+                            "value": "adminprocurement@tafesa.edu.au"
+                        },
+                        {
+                            "value": "Campus HVAC & Mechanical Systems (LPSC)"
+                        },
+                        {
+                            "value": "Facilities and Building Management"
+                        },
+                        {
+                            "value": "New requirement"
+                        },
+                        {
+                            "value": "Open"
+                        },
+                        {
+                            "value": "SA Tenders and Contracts"
+                        },
+                        {
+                            "value": "Possible"
+                        },
+                        {
+                            "display": "30-Sep-27",
+                            "value": "2027-09-29T14:30:00Z"
+                        },
+                        {
+                            "value": "Initiating"
+                        }
+                    ],
+                    "href": "records/Activity%20Planning/35771?fromControl=Control1",
+                    "id": 35771
+                },
+                {
+                    "values": [
+                        {
+                            "value": "PAR35770"
+                        },
+                        {
+                            "display": "03-Dec-2026",
+                            "value": "2026-12-02T23:30:15.592Z"
+                        },
+                        {
+                            "value": "TAFE SA"
+                        },
+                        {
+                            "value": "Operations - Infrastructure & Supply Chain "
+                        },
+                        {
+                            "value": "adminprocurement@tafesa.edu.au"
+                        },
+                        {
+                            "value": "Campus HVAC & Mechanical Systems (Cost Manager)\n"
+                        },
+                        {
+                            "value": "Facilities and Building Management"
+                        },
+                        {
+                            "value": "New requirement"
+                        },
+                        {
+                            "value": "Open"
+                        },
+                        {
+                            "value": "SA Tenders and Contracts"
+                        },
+                        {
+                            "value": "Possible"
+                        },
+                        {
+                            "display": "30-Sep-27",
+                            "value": "2027-09-29T14:30:00Z"
+                        },
+                        {
+                            "value": "Initiating"
+                        }
+                    ],
+                    "href": "records/Activity%20Planning/35770?fromControl=Control1",
+                    "id": 35770
+                },
+                {
+                    "values": [
+                        {
                             "value": "PAR35769"
                         },
                         {
@@ -445,6 +1244,53 @@
                     ],
                     "href": "records/Activity%20Planning/35763?fromControl=Control1",
                     "id": 35763
+                },
+                {
+                    "values": [
+                        {
+                            "value": "PAR35760"
+                        },
+                        {
+                            "display": "02-Dec-2026",
+                            "value": "2026-12-02T04:13:25.471Z"
+                        },
+                        {
+                            "value": "Attorney General's"
+                        },
+                        {
+                            "value": "Technology Services"
+                        },
+                        {
+                            "value": "reanna.connolly@sa.gov.au"
+                        },
+                        {
+                            "value": "Cultural Precinct Digital and ICT Roadmap initiative"
+                        },
+                        {
+                            "value": "ICT Software and Technology"
+                        },
+                        {
+                            "value": "New requirement"
+                        },
+                        {
+                            "value": "Limited"
+                        },
+                        {
+                            "value": "Email"
+                        },
+                        {
+                            "value": "Certain"
+                        },
+                        {
+                            "display": "15-Jan-27",
+                            "value": "2027-01-14T13:30:00Z"
+                        },
+                        {
+                            "value": "Initiating"
+                        }
+                    ],
+                    "href": "records/Activity%20Planning/35760?fromControl=Control1",
+                    "id": 35760
                 },
                 {
                     "values": [
@@ -1452,7 +2298,7 @@
                             "value": "Education.ProcurementUnit@sa.gov.au"
                         },
                         {
-                            "value": "Inclusion Resources"
+                            "value": "OECD - Inclusion Resources"
                         },
                         {
                             "value": "Advisory and Consultancy Services"
@@ -1467,7 +2313,7 @@
                             "value": "Email"
                         },
                         {
-                            "value": "Almost Certain"
+                            "value": "Probable"
                         },
                         {
                             "display": "22-Feb-27",
@@ -1499,7 +2345,7 @@
                             "value": "Education.ProcurementUnit@sa.gov.au"
                         },
                         {
-                            "value": "Web Design and Development"
+                            "value": "OECD - Web Design and Development"
                         },
                         {
                             "value": "ICT Software and Technology"
@@ -1514,7 +2360,7 @@
                             "value": "SA Tenders and Contracts"
                         },
                         {
-                            "value": "Almost Certain"
+                            "value": "Probable"
                         },
                         {
                             "display": "01-May-27",
@@ -2231,53 +3077,6 @@
                     ],
                     "href": "records/Activity%20Planning/35599?fromControl=Control1",
                     "id": 35599
-                },
-                {
-                    "values": [
-                        {
-                            "value": "PAR35597"
-                        },
-                        {
-                            "display": "16-Nov-2026",
-                            "value": "2026-11-16T04:56:56.868Z"
-                        },
-                        {
-                            "value": "Education"
-                        },
-                        {
-                            "value": "Schools and Preschools"
-                        },
-                        {
-                            "value": "Education.ProcurementUnit@sa.gov.au"
-                        },
-                        {
-                            "value": " iMac Replacement Program - 2027"
-                        },
-                        {
-                            "value": "ICT Software and Technology"
-                        },
-                        {
-                            "value": "Recompete expiring contract"
-                        },
-                        {
-                            "value": "Limited"
-                        },
-                        {
-                            "value": "SA Tenders and Contracts"
-                        },
-                        {
-                            "value": "Certain"
-                        },
-                        {
-                            "display": "30-Nov-26",
-                            "value": "2026-11-29T13:30:00Z"
-                        },
-                        {
-                            "value": "Initiating"
-                        }
-                    ],
-                    "href": "records/Activity%20Planning/35597?fromControl=Control1",
-                    "id": 35597
                 },
                 {
                     "values": [
@@ -3735,53 +4534,6 @@
                     ],
                     "href": "records/Activity%20Planning/34600?fromControl=Control1",
                     "id": 34600
-                },
-                {
-                    "values": [
-                        {
-                            "value": "PAR34599"
-                        },
-                        {
-                            "display": "03-Nov-2026",
-                            "value": "2026-11-03T02:56:27.729Z"
-                        },
-                        {
-                            "value": "Education"
-                        },
-                        {
-                            "value": "Schools and Preschools"
-                        },
-                        {
-                            "value": "damien.white3@sa.gov.au"
-                        },
-                        {
-                            "value": "Replacement Server Aberfoyle Park High School"
-                        },
-                        {
-                            "value": "ICT Software and Technology"
-                        },
-                        {
-                            "value": "New requirement"
-                        },
-                        {
-                            "value": "Limited"
-                        },
-                        {
-                            "value": "SA Tenders and Contracts"
-                        },
-                        {
-                            "value": "Almost Certain"
-                        },
-                        {
-                            "display": "10-Nov-26",
-                            "value": "2026-11-09T13:30:00Z"
-                        },
-                        {
-                            "value": "Acquisition Planning"
-                        }
-                    ],
-                    "href": "records/Activity%20Planning/34599?fromControl=Control1",
-                    "id": 34599
                 },
                 {
                     "values": [
@@ -10075,7 +10827,7 @@
                             "value": "2027-01-11T13:30:00Z"
                         },
                         {
-                            "value": "Initiating"
+                            "value": "Acquisition Planning"
                         }
                     ],
                     "href": "records/Activity%20Planning/34148?fromControl=Control1",
@@ -13014,7 +13766,7 @@
                             "value": "DEW.Procurement@sa.gov.au"
                         },
                         {
-                            "value": "Admirals Arch Boardwalk Replacement Stage 2  "
+                            "value": "Admirals Arch Boardwalk Replacement Stage 2  -Construction "
                         },
                         {
                             "value": "Construction"
@@ -16398,7 +17150,7 @@
                             "value": "Education.ProcurementUnit@sa.gov.au"
                         },
                         {
-                            "value": "Development of a Monitoring Framework "
+                            "value": "Monitoring Framework Development "
                         },
                         {
                             "value": "Research and Scientific"
@@ -20283,53 +21035,6 @@
                 {
                     "values": [
                         {
-                            "value": "PAR30959"
-                        },
-                        {
-                            "display": "01-Jul-2026",
-                            "value": "2026-07-01T03:54:20.444Z"
-                        },
-                        {
-                            "value": "ReturnToWorkSA"
-                        },
-                        {
-                            "value": "Finance and Investments"
-                        },
-                        {
-                            "value": "procurement@rtwsa.com"
-                        },
-                        {
-                            "value": "Internal Audit Services "
-                        },
-                        {
-                            "value": "Financial Services"
-                        },
-                        {
-                            "value": "Secondary procurement process"
-                        },
-                        {
-                            "value": "Limited"
-                        },
-                        {
-                            "value": "SA Tenders and Contracts"
-                        },
-                        {
-                            "value": "Possible"
-                        },
-                        {
-                            "display": "30-Nov-26",
-                            "value": "2026-11-29T13:30:00Z"
-                        },
-                        {
-                            "value": "Released to Market"
-                        }
-                    ],
-                    "href": "records/Activity%20Planning/30959?fromControl=Control1",
-                    "id": 30959
-                },
-                {
-                    "values": [
-                        {
                             "value": "PAR30957"
                         },
                         {
@@ -20646,11 +21351,11 @@
                             "value": "Probable"
                         },
                         {
-                            "display": "23-Nov-26",
-                            "value": "2026-11-22T13:30:00Z"
+                            "display": "18-Jan-27",
+                            "value": "2027-01-17T13:30:00Z"
                         },
                         {
-                            "value": "Initiating"
+                            "value": "Acquisition Planning"
                         }
                     ],
                     "href": "records/Activity%20Planning/30938?fromControl=Control1",
@@ -22864,711 +23569,6 @@
                     ],
                     "href": "records/Activity%20Planning/15574?fromControl=Control1",
                     "id": 15574
-                },
-                {
-                    "values": [
-                        {
-                            "value": "PAR15573"
-                        },
-                        {
-                            "display": "25-Jun-2026",
-                            "value": "2026-06-25T05:01:14.315Z"
-                        },
-                        {
-                            "value": "Education"
-                        },
-                        {
-                            "value": "Information and Communication Technology Services"
-                        },
-                        {
-                            "value": "Education.ProcurementUnit@sa.gov.au"
-                        },
-                        {
-                            "value": "Makers Empire Enterprise Agreement"
-                        },
-                        {
-                            "value": "ICT Software and Technology"
-                        },
-                        {
-                            "value": "Recompete expiring contract"
-                        },
-                        {
-                            "value": "Limited"
-                        },
-                        {
-                            "value": "SA Tenders and Contracts"
-                        },
-                        {
-                            "value": "Almost Certain"
-                        },
-                        {
-                            "display": "01-Aug-27",
-                            "value": "2027-07-31T14:30:00Z"
-                        },
-                        {
-                            "value": "Initiating"
-                        }
-                    ],
-                    "href": "records/Activity%20Planning/15573?fromControl=Control1",
-                    "id": 15573
-                },
-                {
-                    "values": [
-                        {
-                            "value": "PAR15572"
-                        },
-                        {
-                            "display": "25-Jun-2026",
-                            "value": "2026-06-25T05:01:14.238Z"
-                        },
-                        {
-                            "value": "Education"
-                        },
-                        {
-                            "value": "Information and Communication Technology Services"
-                        },
-                        {
-                            "value": "Education.ProcurementUnit@sa.gov.au"
-                        },
-                        {
-                            "value": "ICT Services Administration Server Hardware"
-                        },
-                        {
-                            "value": "ICT Software and Technology"
-                        },
-                        {
-                            "value": "Recompete expiring contract"
-                        },
-                        {
-                            "value": "Open"
-                        },
-                        {
-                            "value": "SA Tenders and Contracts"
-                        },
-                        {
-                            "value": "Almost Certain"
-                        },
-                        {
-                            "display": "01-May-27",
-                            "value": "2027-04-30T14:30:00Z"
-                        },
-                        {
-                            "value": "Initiating"
-                        }
-                    ],
-                    "href": "records/Activity%20Planning/15572?fromControl=Control1",
-                    "id": 15572
-                },
-                {
-                    "values": [
-                        {
-                            "value": "PAR15570"
-                        },
-                        {
-                            "display": "25-Jun-2026",
-                            "value": "2026-06-25T05:01:14.153Z"
-                        },
-                        {
-                            "value": "Education"
-                        },
-                        {
-                            "value": "Information and Communication Technology Services"
-                        },
-                        {
-                            "value": "Education.ProcurementUnit@sa.gov.au"
-                        },
-                        {
-                            "value": "Cisco Enterprise Agreement (Schools and Corporate)"
-                        },
-                        {
-                            "value": "ICT Software and Technology"
-                        },
-                        {
-                            "value": "Recompete expiring contract"
-                        },
-                        {
-                            "value": "Open"
-                        },
-                        {
-                            "value": "SA Tenders and Contracts"
-                        },
-                        {
-                            "value": "Certain"
-                        },
-                        {
-                            "display": "01-Feb-27",
-                            "value": "2027-01-31T13:30:00Z"
-                        },
-                        {
-                            "value": "Initiating"
-                        }
-                    ],
-                    "href": "records/Activity%20Planning/15570?fromControl=Control1",
-                    "id": 15570
-                },
-                {
-                    "values": [
-                        {
-                            "value": "PAR15569"
-                        },
-                        {
-                            "display": "25-Jun-2026",
-                            "value": "2026-06-25T05:01:14.11Z"
-                        },
-                        {
-                            "value": "Education"
-                        },
-                        {
-                            "value": "Information and Communication Technology Services"
-                        },
-                        {
-                            "value": "Education.ProcurementUnit@sa.gov.au"
-                        },
-                        {
-                            "value": "Microsoft Enterprise Agreement for Education Licensing"
-                        },
-                        {
-                            "value": "ICT Software and Technology"
-                        },
-                        {
-                            "value": "Recompete expiring contract"
-                        },
-                        {
-                            "value": "Limited"
-                        },
-                        {
-                            "value": "SA Tenders and Contracts"
-                        },
-                        {
-                            "value": "Certain"
-                        },
-                        {
-                            "display": "31-Mar-27",
-                            "value": "2027-03-30T13:30:00Z"
-                        },
-                        {
-                            "value": "Initiating"
-                        }
-                    ],
-                    "href": "records/Activity%20Planning/15569?fromControl=Control1",
-                    "id": 15569
-                },
-                {
-                    "values": [
-                        {
-                            "value": "PAR15567"
-                        },
-                        {
-                            "display": "25-Jun-2026",
-                            "value": "2026-06-25T05:01:13.953Z"
-                        },
-                        {
-                            "value": "Education"
-                        },
-                        {
-                            "value": "Information and Communication Technology Services"
-                        },
-                        {
-                            "value": "Education.ProcurementUnit@sa.gov.au"
-                        },
-                        {
-                            "value": "JIRA and Confluence licensing"
-                        },
-                        {
-                            "value": "ICT Software and Technology"
-                        },
-                        {
-                            "value": "Recompete expiring contract"
-                        },
-                        {
-                            "value": "Limited"
-                        },
-                        {
-                            "value": "SA Tenders and Contracts"
-                        },
-                        {
-                            "value": "Almost Certain"
-                        },
-                        {
-                            "display": "01-Feb-28",
-                            "value": "2028-01-31T13:30:00Z"
-                        },
-                        {
-                            "value": "Initiating"
-                        }
-                    ],
-                    "href": "records/Activity%20Planning/15567?fromControl=Control1",
-                    "id": 15567
-                },
-                {
-                    "values": [
-                        {
-                            "value": "PAR15566"
-                        },
-                        {
-                            "display": "25-Jun-2026",
-                            "value": "2026-06-25T05:01:13.905Z"
-                        },
-                        {
-                            "value": "Education"
-                        },
-                        {
-                            "value": "Information and Communication Technology Services"
-                        },
-                        {
-                            "value": "Education.ProcurementUnit@sa.gov.au"
-                        },
-                        {
-                            "value": "Salesforce Resourcing"
-                        },
-                        {
-                            "value": "ICT Software and Technology"
-                        },
-                        {
-                            "value": "Recompete expiring contract"
-                        },
-                        {
-                            "value": "Limited"
-                        },
-                        {
-                            "value": "SA Tenders and Contracts"
-                        },
-                        {
-                            "value": "Probable"
-                        },
-                        {
-                            "display": "01-Dec-27",
-                            "value": "2027-11-30T13:30:00Z"
-                        },
-                        {
-                            "value": "Initiating"
-                        }
-                    ],
-                    "href": "records/Activity%20Planning/15566?fromControl=Control1",
-                    "id": 15566
-                },
-                {
-                    "values": [
-                        {
-                            "value": "PAR15565"
-                        },
-                        {
-                            "display": "25-Jun-2026",
-                            "value": "2026-06-25T05:01:13.858Z"
-                        },
-                        {
-                            "value": "Education"
-                        },
-                        {
-                            "value": "Information and Communication Technology Services"
-                        },
-                        {
-                            "value": "Education.ProcurementUnit@sa.gov.au"
-                        },
-                        {
-                            "value": "Schools WordPress Multisite Project"
-                        },
-                        {
-                            "value": "ICT Software and Technology"
-                        },
-                        {
-                            "value": "Recompete expiring contract"
-                        },
-                        {
-                            "value": "Limited"
-                        },
-                        {
-                            "value": "SA Tenders and Contracts"
-                        },
-                        {
-                            "value": "Almost Certain"
-                        },
-                        {
-                            "display": "01-Feb-27",
-                            "value": "2027-01-31T13:30:00Z"
-                        },
-                        {
-                            "value": "Initiating"
-                        }
-                    ],
-                    "href": "records/Activity%20Planning/15565?fromControl=Control1",
-                    "id": 15565
-                },
-                {
-                    "values": [
-                        {
-                            "value": "PAR15564"
-                        },
-                        {
-                            "display": "25-Jun-2026",
-                            "value": "2026-06-25T05:01:13.818Z"
-                        },
-                        {
-                            "value": "Education"
-                        },
-                        {
-                            "value": "Information and Communication Technology Services"
-                        },
-                        {
-                            "value": "Education.ProcurementUnit@sa.gov.au"
-                        },
-                        {
-                            "value": "Prisma Cloud Licensing"
-                        },
-                        {
-                            "value": "ICT Software and Technology"
-                        },
-                        {
-                            "value": "Recompete expiring contract"
-                        },
-                        {
-                            "value": "Limited"
-                        },
-                        {
-                            "value": "SA Tenders and Contracts"
-                        },
-                        {
-                            "value": "Almost Certain"
-                        },
-                        {
-                            "display": "01-Sep-27",
-                            "value": "2027-08-31T14:30:00Z"
-                        },
-                        {
-                            "value": "Initiating"
-                        }
-                    ],
-                    "href": "records/Activity%20Planning/15564?fromControl=Control1",
-                    "id": 15564
-                },
-                {
-                    "values": [
-                        {
-                            "value": "PAR15563"
-                        },
-                        {
-                            "display": "25-Jun-2026",
-                            "value": "2026-06-25T05:01:13.776Z"
-                        },
-                        {
-                            "value": "Education"
-                        },
-                        {
-                            "value": "Information and Communication Technology Services"
-                        },
-                        {
-                            "value": "Education.ProcurementUnit@sa.gov.au"
-                        },
-                        {
-                            "value": "Printer bulk purchase"
-                        },
-                        {
-                            "value": "ICT Software and Technology"
-                        },
-                        {
-                            "value": "Recompete expiring contract"
-                        },
-                        {
-                            "value": "Limited"
-                        },
-                        {
-                            "value": "SA Tenders and Contracts"
-                        },
-                        {
-                            "value": "Probable"
-                        },
-                        {
-                            "display": "01-Mar-27",
-                            "value": "2027-02-28T13:30:00Z"
-                        },
-                        {
-                            "value": "Initiating"
-                        }
-                    ],
-                    "href": "records/Activity%20Planning/15563?fromControl=Control1",
-                    "id": 15563
-                },
-                {
-                    "values": [
-                        {
-                            "value": "PAR15561"
-                        },
-                        {
-                            "display": "25-Jun-2026",
-                            "value": "2026-06-25T05:01:13.685Z"
-                        },
-                        {
-                            "value": "Education"
-                        },
-                        {
-                            "value": "Information and Communication Technology Services"
-                        },
-                        {
-                            "value": "Education.ProcurementUnit@sa.gov.au"
-                        },
-                        {
-                            "value": "Oracle Licensing"
-                        },
-                        {
-                            "value": "ICT Software and Technology"
-                        },
-                        {
-                            "value": "Recompete expiring contract"
-                        },
-                        {
-                            "value": "Limited"
-                        },
-                        {
-                            "value": "SA Tenders and Contracts"
-                        },
-                        {
-                            "value": "Certain"
-                        },
-                        {
-                            "display": "01-Mar-28",
-                            "value": "2028-02-29T13:30:00Z"
-                        },
-                        {
-                            "value": "Initiating"
-                        }
-                    ],
-                    "href": "records/Activity%20Planning/15561?fromControl=Control1",
-                    "id": 15561
-                },
-                {
-                    "values": [
-                        {
-                            "value": "PAR15560"
-                        },
-                        {
-                            "display": "25-Jun-2026",
-                            "value": "2026-06-25T05:01:13.642Z"
-                        },
-                        {
-                            "value": "Education"
-                        },
-                        {
-                            "value": "Information and Communication Technology Services"
-                        },
-                        {
-                            "value": "Education.ProcurementUnit@sa.gov.au"
-                        },
-                        {
-                            "value": "Salesforce Licensing"
-                        },
-                        {
-                            "value": "ICT Software and Technology"
-                        },
-                        {
-                            "value": "Recompete expiring contract"
-                        },
-                        {
-                            "value": "Limited"
-                        },
-                        {
-                            "value": "SA Tenders and Contracts"
-                        },
-                        {
-                            "value": "Certain"
-                        },
-                        {
-                            "display": "01-Dec-27",
-                            "value": "2027-11-30T13:30:00Z"
-                        },
-                        {
-                            "value": "Initiating"
-                        }
-                    ],
-                    "href": "records/Activity%20Planning/15560?fromControl=Control1",
-                    "id": 15560
-                },
-                {
-                    "values": [
-                        {
-                            "value": "PAR15559"
-                        },
-                        {
-                            "display": "25-Jun-2026",
-                            "value": "2026-06-25T05:01:13.598Z"
-                        },
-                        {
-                            "value": "Education"
-                        },
-                        {
-                            "value": "Information and Communication Technology Services"
-                        },
-                        {
-                            "value": "Education.ProcurementUnit@sa.gov.au"
-                        },
-                        {
-                            "value": "VMWare Software Licensing"
-                        },
-                        {
-                            "value": "ICT Software and Technology"
-                        },
-                        {
-                            "value": "Recompete expiring contract"
-                        },
-                        {
-                            "value": "Limited"
-                        },
-                        {
-                            "value": "SA Tenders and Contracts"
-                        },
-                        {
-                            "value": "Almost Certain"
-                        },
-                        {
-                            "display": "01-Feb-28",
-                            "value": "2028-01-31T13:30:00Z"
-                        },
-                        {
-                            "value": "Initiating"
-                        }
-                    ],
-                    "href": "records/Activity%20Planning/15559?fromControl=Control1",
-                    "id": 15559
-                },
-                {
-                    "values": [
-                        {
-                            "value": "PAR15558"
-                        },
-                        {
-                            "display": "25-Jun-2026",
-                            "value": "2026-06-25T05:01:13.554Z"
-                        },
-                        {
-                            "value": "Education"
-                        },
-                        {
-                            "value": "Information and Communication Technology Services"
-                        },
-                        {
-                            "value": "Education.ProcurementUnit@sa.gov.au"
-                        },
-                        {
-                            "value": "Mile End Network Hosting"
-                        },
-                        {
-                            "value": "ICT Software and Technology"
-                        },
-                        {
-                            "value": "Recompete expiring contract"
-                        },
-                        {
-                            "value": "Open"
-                        },
-                        {
-                            "value": "SA Tenders and Contracts"
-                        },
-                        {
-                            "value": "Certain"
-                        },
-                        {
-                            "display": "01-Feb-28",
-                            "value": "2028-01-31T13:30:00Z"
-                        },
-                        {
-                            "value": "Initiating"
-                        }
-                    ],
-                    "href": "records/Activity%20Planning/15558?fromControl=Control1",
-                    "id": 15558
-                },
-                {
-                    "values": [
-                        {
-                            "value": "PAR15557"
-                        },
-                        {
-                            "display": "25-Jun-2026",
-                            "value": "2026-06-25T05:01:13.503Z"
-                        },
-                        {
-                            "value": "Education"
-                        },
-                        {
-                            "value": "Information and Communication Technology Services"
-                        },
-                        {
-                            "value": "Education.ProcurementUnit@sa.gov.au"
-                        },
-                        {
-                            "value": "AV equipment"
-                        },
-                        {
-                            "value": "ICT Software and Technology"
-                        },
-                        {
-                            "value": "New requirement"
-                        },
-                        {
-                            "value": "Limited"
-                        },
-                        {
-                            "value": "SA Tenders and Contracts"
-                        },
-                        {
-                            "value": "Possible"
-                        },
-                        {
-                            "display": "01-Feb-28",
-                            "value": "2028-01-31T13:30:00Z"
-                        },
-                        {
-                            "value": "Initiating"
-                        }
-                    ],
-                    "href": "records/Activity%20Planning/15557?fromControl=Control1",
-                    "id": 15557
-                },
-                {
-                    "values": [
-                        {
-                            "value": "PAR15556"
-                        },
-                        {
-                            "display": "25-Jun-2026",
-                            "value": "2026-06-25T05:01:13.445Z"
-                        },
-                        {
-                            "value": "Education"
-                        },
-                        {
-                            "value": "Information and Communication Technology Services"
-                        },
-                        {
-                            "value": "Education.ProcurementUnit@sa.gov.au"
-                        },
-                        {
-                            "value": "Corporate AV upgrade - remaining facilities"
-                        },
-                        {
-                            "value": "ICT Software and Technology"
-                        },
-                        {
-                            "value": "New requirement"
-                        },
-                        {
-                            "value": "Open"
-                        },
-                        {
-                            "value": "SA Tenders and Contracts"
-                        },
-                        {
-                            "value": "Possible"
-                        },
-                        {
-                            "display": "01-Feb-28",
-                            "value": "2028-01-31T13:30:00Z"
-                        },
-                        {
-                            "value": "Initiating"
-                        }
-                    ],
-                    "href": "records/Activity%20Planning/15556?fromControl=Control1",
-                    "id": 15556
                 }
             ],
             "aggregates": []
