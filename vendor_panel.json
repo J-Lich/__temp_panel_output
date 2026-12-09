@@ -67,9 +67,291 @@
                 "filter": true
             }
         ],
-        "totalRows": 2007,
+        "totalRows": 2008,
         "data": {
             "rows": [
+                {
+                    "values": [
+                        {
+                            "value": "PAR35852"
+                        },
+                        {
+                            "display": "09-Dec-2026",
+                            "value": "2026-12-09T05:33:29.982Z"
+                        },
+                        {
+                            "value": "Infrastructure and Transport"
+                        },
+                        {
+                            "value": "People and Corporate Services - AGFMA"
+                        },
+                        {
+                            "value": "dit.goodsandservices@sa.gov.au"
+                        },
+                        {
+                            "value": "Asset Data Collector Panel"
+                        },
+                        {
+                            "value": "Facilities and Building Management"
+                        },
+                        {
+                            "value": "New requirement"
+                        },
+                        {
+                            "value": "Open"
+                        },
+                        {
+                            "value": "SA Tenders and Contracts"
+                        },
+                        {
+                            "value": "Probable"
+                        },
+                        {
+                            "display": "01-May-27",
+                            "value": "2027-04-30T14:30:00Z"
+                        },
+                        {
+                            "value": "Initiating"
+                        }
+                    ],
+                    "href": "records/Activity%20Planning/35852?fromControl=Control1",
+                    "id": 35852
+                },
+                {
+                    "values": [
+                        {
+                            "value": "PAR35851"
+                        },
+                        {
+                            "display": "09-Dec-2026",
+                            "value": "2026-12-09T04:47:36.927Z"
+                        },
+                        {
+                            "value": "Premier and Cabinet"
+                        },
+                        {
+                            "value": "SA Motor Sport Board"
+                        },
+                        {
+                            "value": "samsbprocurement@sa.gov.au"
+                        },
+                        {
+                            "value": "Adelaide Pit Building \u2013 Electrical Infrastructure"
+                        },
+                        {
+                            "value": "Other"
+                        },
+                        {
+                            "value": "New requirement"
+                        },
+                        {
+                            "value": "Open"
+                        },
+                        {
+                            "value": "SA Tenders and Contracts"
+                        },
+                        {
+                            "value": "Certain"
+                        },
+                        {
+                            "display": "17-Dec-26",
+                            "value": "2026-12-16T13:30:00Z"
+                        },
+                        {
+                            "value": "Acquisition Planning"
+                        }
+                    ],
+                    "href": "records/Activity%20Planning/35851?fromControl=Control1",
+                    "id": 35851
+                },
+                {
+                    "values": [
+                        {
+                            "value": "PAR35849"
+                        },
+                        {
+                            "display": "09-Dec-2026",
+                            "value": "2026-12-09T04:43:54.793Z"
+                        },
+                        {
+                            "value": "Premier and Cabinet"
+                        },
+                        {
+                            "value": "SA Motor Sport Board"
+                        },
+                        {
+                            "value": "SAMSBProcurement@sa.gov.au"
+                        },
+                        {
+                            "value": "Adelaide Pit Building \u2013 Mechanical Services"
+                        },
+                        {
+                            "value": "Construction"
+                        },
+                        {
+                            "value": "New requirement"
+                        },
+                        {
+                            "value": "Open"
+                        },
+                        {
+                            "value": "SA Tenders and Contracts"
+                        },
+                        {
+                            "value": "Certain"
+                        },
+                        {
+                            "display": "18-Dec-26",
+                            "value": "2026-12-17T13:30:00Z"
+                        },
+                        {
+                            "value": "Acquisition Planning"
+                        }
+                    ],
+                    "href": "records/Activity%20Planning/35849?fromControl=Control1",
+                    "id": 35849
+                },
+                {
+                    "values": [
+                        {
+                            "value": "PAR35848"
+                        },
+                        {
+                            "display": "09-Dec-2026",
+                            "value": "2026-12-09T04:40:39.26Z"
+                        },
+                        {
+                            "value": "Premier and Cabinet"
+                        },
+                        {
+                            "value": "SA Motor Sport Board"
+                        },
+                        {
+                            "value": "SAMSBProcurement@sa.gov.au"
+                        },
+                        {
+                            "value": "Adelaide Pit Building \u2013 Fire Protection System"
+                        },
+                        {
+                            "value": "Construction"
+                        },
+                        {
+                            "value": "New requirement"
+                        },
+                        {
+                            "value": "Open"
+                        },
+                        {
+                            "value": "SA Tenders and Contracts"
+                        },
+                        {
+                            "value": "Certain"
+                        },
+                        {
+                            "display": "18-Dec-26",
+                            "value": "2026-12-17T13:30:00Z"
+                        },
+                        {
+                            "value": "Acquisition Planning"
+                        }
+                    ],
+                    "href": "records/Activity%20Planning/35848?fromControl=Control1",
+                    "id": 35848
+                },
+                {
+                    "values": [
+                        {
+                            "value": "PAR35847"
+                        },
+                        {
+                            "display": "09-Dec-2026",
+                            "value": "2026-12-09T04:35:46.31Z"
+                        },
+                        {
+                            "value": "Premier and Cabinet"
+                        },
+                        {
+                            "value": "SA Motor Sport Board"
+                        },
+                        {
+                            "value": "SAMSBProcurement@sa.gov.au"
+                        },
+                        {
+                            "value": "MotoGP Launch Event"
+                        },
+                        {
+                            "value": "Communications and Marketing"
+                        },
+                        {
+                            "value": "New requirement"
+                        },
+                        {
+                            "value": "Open"
+                        },
+                        {
+                            "value": "SA Tenders and Contracts"
+                        },
+                        {
+                            "value": "Certain"
+                        },
+                        {
+                            "display": "14-Dec-26",
+                            "value": "2026-12-13T13:30:00Z"
+                        },
+                        {
+                            "value": "Acquisition Planning"
+                        }
+                    ],
+                    "href": "records/Activity%20Planning/35847?fromControl=Control1",
+                    "id": 35847
+                },
+                {
+                    "values": [
+                        {
+                            "value": "PAR35841"
+                        },
+                        {
+                            "display": "09-Dec-2026",
+                            "value": "2026-12-08T23:23:05.727Z"
+                        },
+                        {
+                            "value": "Limestone Coast Landscape Board"
+                        },
+                        {
+                            "value": ""
+                        },
+                        {
+                            "value": ""
+                        },
+                        {
+                            "value": "Mini-digger purchase"
+                        },
+                        {
+                            "value": "Environmental"
+                        },
+                        {
+                            "value": "New requirement"
+                        },
+                        {
+                            "value": "Limited"
+                        },
+                        {
+                            "value": "Email"
+                        },
+                        {
+                            "value": "Certain"
+                        },
+                        {
+                            "display": "14-Dec-26",
+                            "value": "2026-12-13T13:30:00Z"
+                        },
+                        {
+                            "value": "Initiating"
+                        }
+                    ],
+                    "href": "records/Activity%20Planning/35841?fromControl=Control1",
+                    "id": 35841
+                },
                 {
                     "values": [
                         {
@@ -1189,7 +1471,7 @@
                         },
                         {
                             "display": "30-Nov-26",
-                            "value": "2026-11-29T23:00:00Z"
+                            "value": "2026-11-30T00:00:00Z"
                         },
                         {
                             "value": "Released to Market"
@@ -1714,6 +1996,53 @@
                     ],
                     "href": "records/Activity%20Planning/35732?fromControl=Control1",
                     "id": 35732
+                },
+                {
+                    "values": [
+                        {
+                            "value": "PAR35726"
+                        },
+                        {
+                            "display": "26-Nov-2026",
+                            "value": "2026-11-26T05:27:20.592Z"
+                        },
+                        {
+                            "value": "Attorney General's"
+                        },
+                        {
+                            "value": "Electoral Commission SA"
+                        },
+                        {
+                            "value": "Darien.O'Reilly@sa.gov.au"
+                        },
+                        {
+                            "value": "Provision of on-site security guard for ECSA Central Processing Centre"
+                        },
+                        {
+                            "value": "Other"
+                        },
+                        {
+                            "value": "New requirement"
+                        },
+                        {
+                            "value": "Limited"
+                        },
+                        {
+                            "value": "SA Tenders and Contracts"
+                        },
+                        {
+                            "value": "Certain"
+                        },
+                        {
+                            "display": "11-Jan-27",
+                            "value": "2027-01-10T13:30:00Z"
+                        },
+                        {
+                            "value": "Initiating"
+                        }
+                    ],
+                    "href": "records/Activity%20Planning/35726?fromControl=Control1",
+                    "id": 35726
                 },
                 {
                     "values": [
@@ -5666,6 +5995,53 @@
                 {
                     "values": [
                         {
+                            "value": "PAR34515"
+                        },
+                        {
+                            "display": "25-Oct-2026",
+                            "value": "2026-10-25T06:49:29.136Z"
+                        },
+                        {
+                            "value": "Energy and Mining"
+                        },
+                        {
+                            "value": "Corporate and Commercial"
+                        },
+                        {
+                            "value": "john.fitzgerald3@sa.gov.au"
+                        },
+                        {
+                            "value": "Cyber security"
+                        },
+                        {
+                            "value": "ICT Software and Technology"
+                        },
+                        {
+                            "value": "New requirement"
+                        },
+                        {
+                            "value": "Open"
+                        },
+                        {
+                            "value": "SA Tenders and Contracts"
+                        },
+                        {
+                            "value": "Almost Certain"
+                        },
+                        {
+                            "display": "17-Feb-27",
+                            "value": "2027-02-16T13:30:00Z"
+                        },
+                        {
+                            "value": "Initiating"
+                        }
+                    ],
+                    "href": "records/Activity%20Planning/34515?fromControl=Control1",
+                    "id": 34515
+                },
+                {
+                    "values": [
+                        {
                             "value": "PAR34511"
                         },
                         {
@@ -6311,8 +6687,8 @@
                             "value": "Almost Certain"
                         },
                         {
-                            "display": "22-Feb-27",
-                            "value": "2027-02-21T13:30:00Z"
+                            "display": "01-Feb-30",
+                            "value": "2030-01-31T13:30:00Z"
                         },
                         {
                             "value": "Initiating"
@@ -6440,7 +6816,7 @@
                             "value": "Public Administration and Safety"
                         },
                         {
-                            "value": "New requirement"
+                            "value": "Secondary procurement process"
                         },
                         {
                             "value": "Open"
@@ -9191,53 +9567,6 @@
                 {
                     "values": [
                         {
-                            "value": "PAR34315"
-                        },
-                        {
-                            "display": "08-Oct-2026",
-                            "value": "2026-10-08T00:24:23.136Z"
-                        },
-                        {
-                            "value": "Education"
-                        },
-                        {
-                            "value": "Chief Operating Officer"
-                        },
-                        {
-                            "value": "Education.ProcurementUnit@sa.gov.au"
-                        },
-                        {
-                            "value": "Glenunga International High School \u2013 CISCO Maintenance License "
-                        },
-                        {
-                            "value": "ICT Software and Technology"
-                        },
-                        {
-                            "value": "New requirement"
-                        },
-                        {
-                            "value": "Direct Approach"
-                        },
-                        {
-                            "value": "Email"
-                        },
-                        {
-                            "value": "Certain"
-                        },
-                        {
-                            "display": "13-Oct-26",
-                            "value": "2026-10-12T13:30:00Z"
-                        },
-                        {
-                            "value": "Acquisition Planning"
-                        }
-                    ],
-                    "href": "records/Activity%20Planning/34315?fromControl=Control1",
-                    "id": 34315
-                },
-                {
-                    "values": [
-                        {
                             "value": "PAR34312"
                         },
                         {
@@ -10080,53 +10409,6 @@
                     ],
                     "href": "records/Activity%20Planning/34241?fromControl=Control1",
                     "id": 34241
-                },
-                {
-                    "values": [
-                        {
-                            "value": "PAR34238"
-                        },
-                        {
-                            "display": "29-Sep-2026",
-                            "value": "2026-09-29T03:35:23.408Z"
-                        },
-                        {
-                            "value": "Education"
-                        },
-                        {
-                            "value": "Chief Operating Officer"
-                        },
-                        {
-                            "value": "Education.ProcurementUnit@sa.gov.au"
-                        },
-                        {
-                            "value": "Seaford Secondary College - Replacement of Curriculum Servers and SAN"
-                        },
-                        {
-                            "value": "ICT Software and Technology"
-                        },
-                        {
-                            "value": "New requirement"
-                        },
-                        {
-                            "value": "Limited"
-                        },
-                        {
-                            "value": "Email"
-                        },
-                        {
-                            "value": "Almost Certain"
-                        },
-                        {
-                            "display": "05-Oct-26",
-                            "value": "2026-10-04T13:30:00Z"
-                        },
-                        {
-                            "value": "Acquisition Planning"
-                        }
-                    ],
-                    "href": "records/Activity%20Planning/34238?fromControl=Control1",
-                    "id": 34238
                 },
                 {
                     "values": [
@@ -12528,53 +12810,6 @@
                 {
                     "values": [
                         {
-                            "value": "PAR33999"
-                        },
-                        {
-                            "display": "10-Sep-2026",
-                            "value": "2026-09-10T03:59:44.594Z"
-                        },
-                        {
-                            "value": "Education"
-                        },
-                        {
-                            "value": "Curriculum and Learning"
-                        },
-                        {
-                            "value": "Education.ProcurementUnit@sa.gov.au"
-                        },
-                        {
-                            "value": "Co-design and co-delivery of Aboriginal Voice Framework Training 2027-2029\t\t\t\t\n"
-                        },
-                        {
-                            "value": "Human Resources and Staffing"
-                        },
-                        {
-                            "value": "New requirement"
-                        },
-                        {
-                            "value": "Direct Approach"
-                        },
-                        {
-                            "value": "Email"
-                        },
-                        {
-                            "value": "Certain"
-                        },
-                        {
-                            "display": "18-Dec-26",
-                            "value": "2026-12-17T13:30:00Z"
-                        },
-                        {
-                            "value": "Initiating"
-                        }
-                    ],
-                    "href": "records/Activity%20Planning/33999?fromControl=Control1",
-                    "id": 33999
-                },
-                {
-                    "values": [
-                        {
                             "value": "PAR33998"
                         },
                         {
@@ -13549,8 +13784,8 @@
                             "value": "Certain"
                         },
                         {
-                            "display": "09-Nov-26",
-                            "value": "2026-11-08T13:30:00Z"
+                            "display": "11-Jan-27",
+                            "value": "2027-01-10T13:30:00Z"
                         },
                         {
                             "value": "Acquisition Planning"
@@ -14399,7 +14634,7 @@
                             "value": "2026-12-09T13:30:00Z"
                         },
                         {
-                            "value": "Acquisition Planning"
+                            "value": "Released to Market"
                         }
                     ],
                     "href": "records/Activity%20Planning/33818?fromControl=Control1",
@@ -16382,53 +16617,6 @@
                 {
                     "values": [
                         {
-                            "value": "PAR31704"
-                        },
-                        {
-                            "display": "05-Aug-2026",
-                            "value": "2026-08-05T01:48:21.77Z"
-                        },
-                        {
-                            "value": "Renewal SA"
-                        },
-                        {
-                            "value": "Property and Major Projects - Thebarton"
-                        },
-                        {
-                            "value": ""
-                        },
-                        {
-                            "value": "Southwark Grounds - Landscape Architect for Brewery Green"
-                        },
-                        {
-                            "value": "Advisory and Consultancy Services"
-                        },
-                        {
-                            "value": "New requirement"
-                        },
-                        {
-                            "value": "Limited"
-                        },
-                        {
-                            "value": "SA Tenders and Contracts"
-                        },
-                        {
-                            "value": "Certain"
-                        },
-                        {
-                            "display": "31-Aug-26",
-                            "value": "2026-08-30T14:30:00Z"
-                        },
-                        {
-                            "value": "Initiating"
-                        }
-                    ],
-                    "href": "records/Activity%20Planning/31704?fromControl=Control1",
-                    "id": 31704
-                },
-                {
-                    "values": [
-                        {
                             "value": "PAR31702"
                         },
                         {
@@ -16989,6 +17177,53 @@
                     ],
                     "href": "records/Activity%20Planning/31661?fromControl=Control1",
                     "id": 31661
+                },
+                {
+                    "values": [
+                        {
+                            "value": "PAR31660"
+                        },
+                        {
+                            "display": "30-Jul-2026",
+                            "value": "2026-07-30T04:29:33.904Z"
+                        },
+                        {
+                            "value": "Human Services"
+                        },
+                        {
+                            "value": "Office for Women (DHS > WE > OFW)"
+                        },
+                        {
+                            "value": "dhsprocurementcontracts@sa.gov.au"
+                        },
+                        {
+                            "value": "Improve Apprenticeship Peer Support Pilot MoAA"
+                        },
+                        {
+                            "value": "Healthcare and Community Services"
+                        },
+                        {
+                            "value": "New requirement"
+                        },
+                        {
+                            "value": "Limited"
+                        },
+                        {
+                            "value": ""
+                        },
+                        {
+                            "value": "Almost Certain"
+                        },
+                        {
+                            "display": "09-Aug-26",
+                            "value": "2026-08-08T14:30:00Z"
+                        },
+                        {
+                            "value": "Acquisition Planning"
+                        }
+                    ],
+                    "href": "records/Activity%20Planning/31660?fromControl=Control1",
+                    "id": 31660
                 },
                 {
                     "values": [
@@ -23334,241 +23569,6 @@
                     ],
                     "href": "records/Activity%20Planning/15579?fromControl=Control1",
                     "id": 15579
-                },
-                {
-                    "values": [
-                        {
-                            "value": "PAR15578"
-                        },
-                        {
-                            "display": "25-Jun-2026",
-                            "value": "2026-06-25T05:01:14.606Z"
-                        },
-                        {
-                            "value": "Education"
-                        },
-                        {
-                            "value": "Information and Communication Technology Services"
-                        },
-                        {
-                            "value": "Education.ProcurementUnit@sa.gov.au"
-                        },
-                        {
-                            "value": "Cortex Licensing"
-                        },
-                        {
-                            "value": "ICT Software and Technology"
-                        },
-                        {
-                            "value": "Recompete expiring contract"
-                        },
-                        {
-                            "value": "Open"
-                        },
-                        {
-                            "value": "SA Tenders and Contracts"
-                        },
-                        {
-                            "value": "Certain"
-                        },
-                        {
-                            "display": "01-May-28",
-                            "value": "2028-04-30T14:30:00Z"
-                        },
-                        {
-                            "value": "Initiating"
-                        }
-                    ],
-                    "href": "records/Activity%20Planning/15578?fromControl=Control1",
-                    "id": 15578
-                },
-                {
-                    "values": [
-                        {
-                            "value": "PAR15577"
-                        },
-                        {
-                            "display": "25-Jun-2026",
-                            "value": "2026-06-25T05:01:14.56Z"
-                        },
-                        {
-                            "value": "Education"
-                        },
-                        {
-                            "value": "Information and Communication Technology Services"
-                        },
-                        {
-                            "value": "Education.ProcurementUnit@sa.gov.au"
-                        },
-                        {
-                            "value": "CommVault Maintenance Renewal"
-                        },
-                        {
-                            "value": "ICT Software and Technology"
-                        },
-                        {
-                            "value": "Recompete expiring contract"
-                        },
-                        {
-                            "value": "Limited"
-                        },
-                        {
-                            "value": "SA Tenders and Contracts"
-                        },
-                        {
-                            "value": "Almost Certain"
-                        },
-                        {
-                            "display": "01-Mar-28",
-                            "value": "2028-02-29T13:30:00Z"
-                        },
-                        {
-                            "value": "Initiating"
-                        }
-                    ],
-                    "href": "records/Activity%20Planning/15577?fromControl=Control1",
-                    "id": 15577
-                },
-                {
-                    "values": [
-                        {
-                            "value": "PAR15576"
-                        },
-                        {
-                            "display": "25-Jun-2026",
-                            "value": "2026-06-25T05:01:14.479Z"
-                        },
-                        {
-                            "value": "Education"
-                        },
-                        {
-                            "value": "Information and Communication Technology Services"
-                        },
-                        {
-                            "value": "Education.ProcurementUnit@sa.gov.au"
-                        },
-                        {
-                            "value": "Aruba ClearPass Licensing"
-                        },
-                        {
-                            "value": "ICT Software and Technology"
-                        },
-                        {
-                            "value": "Recompete expiring contract"
-                        },
-                        {
-                            "value": "Limited"
-                        },
-                        {
-                            "value": "SA Tenders and Contracts"
-                        },
-                        {
-                            "value": "Almost Certain"
-                        },
-                        {
-                            "display": "01-Dec-27",
-                            "value": "2027-11-30T13:30:00Z"
-                        },
-                        {
-                            "value": "Initiating"
-                        }
-                    ],
-                    "href": "records/Activity%20Planning/15576?fromControl=Control1",
-                    "id": 15576
-                },
-                {
-                    "values": [
-                        {
-                            "value": "PAR15575"
-                        },
-                        {
-                            "display": "25-Jun-2026",
-                            "value": "2026-06-25T05:01:14.403Z"
-                        },
-                        {
-                            "value": "Education"
-                        },
-                        {
-                            "value": "Information and Communication Technology Services"
-                        },
-                        {
-                            "value": "Education.ProcurementUnit@sa.gov.au"
-                        },
-                        {
-                            "value": "Igloo Software (ICE) and Support for Technical Colleges"
-                        },
-                        {
-                            "value": "ICT Software and Technology"
-                        },
-                        {
-                            "value": "Recompete expiring contract"
-                        },
-                        {
-                            "value": "Limited"
-                        },
-                        {
-                            "value": "SA Tenders and Contracts"
-                        },
-                        {
-                            "value": "Almost Certain"
-                        },
-                        {
-                            "display": "01-Nov-27",
-                            "value": "2027-10-31T13:30:00Z"
-                        },
-                        {
-                            "value": "Initiating"
-                        }
-                    ],
-                    "href": "records/Activity%20Planning/15575?fromControl=Control1",
-                    "id": 15575
-                },
-                {
-                    "values": [
-                        {
-                            "value": "PAR15574"
-                        },
-                        {
-                            "display": "25-Jun-2026",
-                            "value": "2026-06-25T05:01:14.355Z"
-                        },
-                        {
-                            "value": "Education"
-                        },
-                        {
-                            "value": "Information and Communication Technology Services"
-                        },
-                        {
-                            "value": "Education.ProcurementUnit@sa.gov.au"
-                        },
-                        {
-                            "value": "Microfocus - Quality Center Testing Software"
-                        },
-                        {
-                            "value": "ICT Software and Technology"
-                        },
-                        {
-                            "value": "Recompete expiring contract"
-                        },
-                        {
-                            "value": "Limited"
-                        },
-                        {
-                            "value": "SA Tenders and Contracts"
-                        },
-                        {
-                            "value": "Almost Certain"
-                        },
-                        {
-                            "display": "01-Oct-27",
-                            "value": "2027-09-30T14:30:00Z"
-                        },
-                        {
-                            "value": "Initiating"
-                        }
-                    ],
-                    "href": "records/Activity%20Planning/15574?fromControl=Control1",
-                    "id": 15574
                 }
             ],
             "aggregates": []
