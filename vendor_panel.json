@@ -67,9 +67,56 @@
                 "filter": true
             }
         ],
-        "totalRows": 2004,
+        "totalRows": 2005,
         "data": {
             "rows": [
+                {
+                    "values": [
+                        {
+                            "value": "PAR35918"
+                        },
+                        {
+                            "display": "16-Dec-2026",
+                            "value": "2026-12-16T01:55:58.404Z"
+                        },
+                        {
+                            "value": "Central Adelaide Local Health Network"
+                        },
+                        {
+                            "value": "SA Pathology"
+                        },
+                        {
+                            "value": ""
+                        },
+                        {
+                            "value": "Maintenance Services and Consumables supply for Femto pulse Instrument"
+                        },
+                        {
+                            "value": "Healthcare and Community Services"
+                        },
+                        {
+                            "value": "New requirement"
+                        },
+                        {
+                            "value": "Direct Approach"
+                        },
+                        {
+                            "value": "Letter"
+                        },
+                        {
+                            "value": "Almost Certain"
+                        },
+                        {
+                            "display": "01-Jan-27",
+                            "value": "2026-12-31T13:30:00Z"
+                        },
+                        {
+                            "value": "Initiating"
+                        }
+                    ],
+                    "href": "records/Activity%20Planning/35918?fromControl=Control1",
+                    "id": 35918
+                },
                 {
                     "values": [
                         {
@@ -163,6 +210,53 @@
                     ],
                     "href": "records/Activity%20Planning/35905?fromControl=Control1",
                     "id": 35905
+                },
+                {
+                    "values": [
+                        {
+                            "value": "PAR35901"
+                        },
+                        {
+                            "display": "15-Dec-2026",
+                            "value": "2026-12-14T23:08:29.815Z"
+                        },
+                        {
+                            "value": "Office of the Chief Information Officer"
+                        },
+                        {
+                            "value": "Across Government Infrastructure and Service Delivery"
+                        },
+                        {
+                            "value": "OCIOProcurementContracts@sa.gov.au"
+                        },
+                        {
+                            "value": "NHSM Professional Services (Customer Agreements)"
+                        },
+                        {
+                            "value": "ICT Software and Technology"
+                        },
+                        {
+                            "value": "Secondary procurement process"
+                        },
+                        {
+                            "value": "Limited"
+                        },
+                        {
+                            "value": "Email"
+                        },
+                        {
+                            "value": "Probable"
+                        },
+                        {
+                            "display": "29-Apr-27",
+                            "value": "2027-04-28T14:30:00Z"
+                        },
+                        {
+                            "value": "Initiating"
+                        }
+                    ],
+                    "href": "records/Activity%20Planning/35901?fromControl=Control1",
+                    "id": 35901
                 },
                 {
                     "values": [
@@ -465,7 +559,7 @@
                             "value": ""
                         },
                         {
-                            "value": "SASI Sports Physiotherapists "
+                            "value": "SASI Titled Sports & Exercise Physiotherapists"
                         },
                         {
                             "value": "Other"
@@ -5333,53 +5427,6 @@
                     ],
                     "href": "records/Activity%20Planning/34633?fromControl=Control1",
                     "id": 34633
-                },
-                {
-                    "values": [
-                        {
-                            "value": "PAR34628"
-                        },
-                        {
-                            "display": "06-Nov-2026",
-                            "value": "2026-11-06T00:23:48.949Z"
-                        },
-                        {
-                            "value": "Education"
-                        },
-                        {
-                            "value": "Schools and Preschools"
-                        },
-                        {
-                            "value": "Education.ProcurementUnit@sa.gov.au"
-                        },
-                        {
-                            "value": "Eastern Fleurieu R-12 School Laptop Purchase"
-                        },
-                        {
-                            "value": "ICT Software and Technology"
-                        },
-                        {
-                            "value": "New requirement"
-                        },
-                        {
-                            "value": "Direct Approach"
-                        },
-                        {
-                            "value": "Email"
-                        },
-                        {
-                            "value": "Almost Certain"
-                        },
-                        {
-                            "display": "10-Nov-26",
-                            "value": "2026-11-09T13:30:00Z"
-                        },
-                        {
-                            "value": "Acquisition Planning"
-                        }
-                    ],
-                    "href": "records/Activity%20Planning/34628?fromControl=Control1",
-                    "id": 34628
                 },
                 {
                     "values": [
@@ -23522,53 +23569,6 @@
                     ],
                     "href": "records/Activity%20Planning/15598?fromControl=Control1",
                     "id": 15598
-                },
-                {
-                    "values": [
-                        {
-                            "value": "PAR15597"
-                        },
-                        {
-                            "display": "25-Jun-2026",
-                            "value": "2026-06-25T05:01:15.796Z"
-                        },
-                        {
-                            "value": "Education"
-                        },
-                        {
-                            "value": "Support and Inclusion"
-                        },
-                        {
-                            "value": "Education.ProcurementUnit@sa.gov.au"
-                        },
-                        {
-                            "value": "SCHOOL-WIDE POSITIVE BEHAVIOUR FOR LEARNING TRAINING"
-                        },
-                        {
-                            "value": "Advisory and Consultancy Services"
-                        },
-                        {
-                            "value": "Recompete expiring contract"
-                        },
-                        {
-                            "value": "Open"
-                        },
-                        {
-                            "value": "SA Tenders and Contracts"
-                        },
-                        {
-                            "value": "Certain"
-                        },
-                        {
-                            "display": "01-Feb-27",
-                            "value": "2027-01-31T13:30:00Z"
-                        },
-                        {
-                            "value": "Initiating"
-                        }
-                    ],
-                    "href": "records/Activity%20Planning/15597?fromControl=Control1",
-                    "id": 15597
                 }
             ],
             "aggregates": []
