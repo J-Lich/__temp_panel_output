@@ -67,9 +67,56 @@
                 "filter": true
             }
         ],
-        "totalRows": 2005,
+        "totalRows": 2004,
         "data": {
             "rows": [
+                {
+                    "values": [
+                        {
+                            "value": "PAR35921"
+                        },
+                        {
+                            "display": "17-Dec-2026",
+                            "value": "2026-12-16T22:54:40.222Z"
+                        },
+                        {
+                            "value": "Primary Industries and Regions"
+                        },
+                        {
+                            "value": "Biosecurity"
+                        },
+                        {
+                            "value": "pirsa.procurement@sa.gov.au"
+                        },
+                        {
+                            "value": "Quarantine Bin Services"
+                        },
+                        {
+                            "value": ""
+                        },
+                        {
+                            "value": "New requirement"
+                        },
+                        {
+                            "value": ""
+                        },
+                        {
+                            "value": ""
+                        },
+                        {
+                            "value": "Probable"
+                        },
+                        {
+                            "display": "08-Mar-27",
+                            "value": "2027-03-07T13:30:00Z"
+                        },
+                        {
+                            "value": "Initiating"
+                        }
+                    ],
+                    "href": "records/Activity%20Planning/35921?fromControl=Control1",
+                    "id": 35921
+                },
                 {
                     "values": [
                         {
@@ -1452,7 +1499,7 @@
                             "value": "Education.ProcurementUnit@sa.gov.au"
                         },
                         {
-                            "value": "Early Childhood Education Leadership"
+                            "value": "OECD - Early Childhood Education Leadership"
                         },
                         {
                             "value": "Advisory and Consultancy Services"
@@ -1808,53 +1855,6 @@
                     ],
                     "href": "records/Activity%20Planning/35790?fromControl=Control1",
                     "id": 35790
-                },
-                {
-                    "values": [
-                        {
-                            "value": "PAR35788"
-                        },
-                        {
-                            "display": "03-Dec-2026",
-                            "value": "2026-12-03T01:32:05.381Z"
-                        },
-                        {
-                            "value": "Renewal SA"
-                        },
-                        {
-                            "value": "Residential Project Delivery and Assets - Asset Management"
-                        },
-                        {
-                            "value": "niyantha.moodley@sa.gov.au"
-                        },
-                        {
-                            "value": "Festival Plaza Stair Waterproofing Rectification Works"
-                        },
-                        {
-                            "value": "Facilities and Building Management"
-                        },
-                        {
-                            "value": "New requirement"
-                        },
-                        {
-                            "value": "Direct Approach"
-                        },
-                        {
-                            "value": "Email"
-                        },
-                        {
-                            "value": "Almost Certain"
-                        },
-                        {
-                            "display": "10-Dec-26",
-                            "value": "2026-12-09T13:30:00Z"
-                        },
-                        {
-                            "value": "Initiating"
-                        }
-                    ],
-                    "href": "records/Activity%20Planning/35788?fromControl=Control1",
-                    "id": 35788
                 },
                 {
                     "values": [
@@ -4084,7 +4084,7 @@
                             "value": "Education.ProcurementUnit@sa.gov.au"
                         },
                         {
-                            "value": "Learning Partner - 'Flying Start' Professional Networks "
+                            "value": "OECD - Learning Partner - 'Flying Start' Professional Networks "
                         },
                         {
                             "value": "Advisory and Consultancy Services"
@@ -5400,7 +5400,7 @@
                             "value": "OECD.Procurement@sa.gov.au"
                         },
                         {
-                            "value": "Mixed Markets Planning"
+                            "value": "OECD - Mixed Markets Planning"
                         },
                         {
                             "value": "Healthcare and Community Services"
@@ -8717,53 +8717,6 @@
                     ],
                     "href": "records/Activity%20Planning/34449?fromControl=Control1",
                     "id": 34449
-                },
-                {
-                    "values": [
-                        {
-                            "value": "PAR34442"
-                        },
-                        {
-                            "display": "20-Oct-2026",
-                            "value": "2026-10-20T06:55:37.151Z"
-                        },
-                        {
-                            "value": "Green Industries SA"
-                        },
-                        {
-                            "value": "Engagement and Communications"
-                        },
-                        {
-                            "value": "DEW.Procurement@sa.gov.au"
-                        },
-                        {
-                            "value": "2026-27 and 2027-28 Circular Impact Accelerator"
-                        },
-                        {
-                            "value": "Advisory and Consultancy Services"
-                        },
-                        {
-                            "value": "New requirement"
-                        },
-                        {
-                            "value": "Direct Approach"
-                        },
-                        {
-                            "value": "Email"
-                        },
-                        {
-                            "value": "Certain"
-                        },
-                        {
-                            "display": "16-Nov-26",
-                            "value": "2026-11-15T13:30:00Z"
-                        },
-                        {
-                            "value": "Acquisition Planning"
-                        }
-                    ],
-                    "href": "records/Activity%20Planning/34442?fromControl=Control1",
-                    "id": 34442
                 },
                 {
                     "values": [
@@ -12403,7 +12356,7 @@
                             "value": "Health.SAASProcurementandContracts@sa.gov.au"
                         },
                         {
-                            "value": "Main Roof Replacement - Tumby Bay Station"
+                            "value": "Main Roof Replacement - Elliston Ambulance Station and Tumby Bay Ambulance Station"
                         },
                         {
                             "value": "Facilities and Building Management"
@@ -12421,8 +12374,8 @@
                             "value": "Certain"
                         },
                         {
-                            "display": "18-Jan-27",
-                            "value": "2027-01-17T13:30:00Z"
+                            "display": "19-Mar-27",
+                            "value": "2027-03-18T13:30:00Z"
                         },
                         {
                             "value": "Initiating"
@@ -15646,7 +15599,7 @@
                             "value": "Education.ProcurementUnit@sa.gov.au"
                         },
                         {
-                            "value": "Aboriginal Community Controlled Organisation (ACCO) Funding Model"
+                            "value": "OECD - Aboriginal Community Controlled Organisation (ACCO) Funding Model"
                         },
                         {
                             "value": "Advisory and Consultancy Services"
@@ -15740,7 +15693,7 @@
                             "value": "Education.ProcurementUnit@sa.gov.au"
                         },
                         {
-                            "value": "Flying Start Professional Education Resources"
+                            "value": "OECD - Flying Start Professional Education Resources"
                         },
                         {
                             "value": "Community and School Services"
@@ -15758,8 +15711,8 @@
                             "value": "Possible"
                         },
                         {
-                            "display": "",
-                            "value": null
+                            "display": "31-Mar-27",
+                            "value": "2027-03-30T13:30:00Z"
                         },
                         {
                             "value": "Acquisition Planning"
@@ -15787,7 +15740,7 @@
                             "value": "Education.ProcurementUnit@sa.gov.au"
                         },
                         {
-                            "value": "Early Childhood Professional Education Resources"
+                            "value": "OECD - Early Childhood Professional Education Resources"
                         },
                         {
                             "value": "Community and School Services"
@@ -15802,7 +15755,7 @@
                             "value": "Email"
                         },
                         {
-                            "value": ""
+                            "value": "Possible"
                         },
                         {
                             "display": "",
@@ -15834,7 +15787,7 @@
                             "value": "Education.ProcurementUnit@sa.gov.au"
                         },
                         {
-                            "value": "Best Practice Educational Resources - Performance Development"
+                            "value": "OECD - Best Practice Educational Resources - Performance Development Cycles"
                         },
                         {
                             "value": "Community and School Services"
@@ -17949,7 +17902,7 @@
                             "value": "OECD.Procurement@sa.gov.au"
                         },
                         {
-                            "value": "Development of a 'Flying Start' Impact Evaluation Framework and Implementation "
+                            "value": "OECD - 'Flying Start' Impact Evaluation Framework and Implementation Development"
                         },
                         {
                             "value": ""
@@ -17964,7 +17917,7 @@
                             "value": ""
                         },
                         {
-                            "value": "Probable"
+                            "value": "Possible"
                         },
                         {
                             "display": "08-Feb-27",
@@ -18231,7 +18184,7 @@
                             "value": "Education.ProcurementUnit@sa.gov.au"
                         },
                         {
-                            "value": "Monitoring Framework Development "
+                            "value": "OECD - Monitoring Framework Development "
                         },
                         {
                             "value": "Research and Scientific"
@@ -18246,11 +18199,11 @@
                             "value": ""
                         },
                         {
-                            "value": "Probable"
+                            "value": "Possible"
                         },
                         {
-                            "display": "01-Dec-26",
-                            "value": "2026-11-30T13:30:00Z"
+                            "display": "31-Mar-27",
+                            "value": "2027-03-30T13:30:00Z"
                         },
                         {
                             "value": "Initiating"
@@ -18278,10 +18231,10 @@
                             "value": "Education.ProcurementUnit@sa.gov.au"
                         },
                         {
-                            "value": "Aboriginal Early Childhood Strategy Initiatives Evaluation "
+                            "value": "OECD - Aboriginal Early Childhood Strategy Initiatives Evaluation "
                         },
                         {
-                            "value": ""
+                            "value": "Advisory and Consultancy Services"
                         },
                         {
                             "value": "New requirement"
@@ -18293,7 +18246,7 @@
                             "value": ""
                         },
                         {
-                            "value": "Probable"
+                            "value": "Possible"
                         },
                         {
                             "display": "31-Mar-27",
@@ -18325,7 +18278,7 @@
                             "value": "Education.ProcurementUnit@sa.gov.au"
                         },
                         {
-                            "value": "Evaluation of the Aboriginal Early Childhood Strategy Initiatives "
+                            "value": "Aboriginal Early Childhood Strategy Initiatives Evaluation "
                         },
                         {
                             "value": "Advisory and Consultancy Services"
@@ -18340,7 +18293,7 @@
                             "value": ""
                         },
                         {
-                            "value": "Probable"
+                            "value": "Possible"
                         },
                         {
                             "display": "01-Aug-27",
@@ -18419,7 +18372,7 @@
                             "value": "OECD.Procurement@sa.gov.au"
                         },
                         {
-                            "value": "CDHC Program Evaluation"
+                            "value": "OECD - Child Development Health Check (CDHC) Program Evaluation"
                         },
                         {
                             "value": "Advisory and Consultancy Services"
@@ -18434,7 +18387,7 @@
                             "value": ""
                         },
                         {
-                            "value": "Probable"
+                            "value": "Possible"
                         },
                         {
                             "display": "01-Jul-27",
@@ -23569,6 +23522,53 @@
                     ],
                     "href": "records/Activity%20Planning/15598?fromControl=Control1",
                     "id": 15598
+                },
+                {
+                    "values": [
+                        {
+                            "value": "PAR15597"
+                        },
+                        {
+                            "display": "25-Jun-2026",
+                            "value": "2026-06-25T05:01:15.796Z"
+                        },
+                        {
+                            "value": "Education"
+                        },
+                        {
+                            "value": "Support and Inclusion"
+                        },
+                        {
+                            "value": "Education.ProcurementUnit@sa.gov.au"
+                        },
+                        {
+                            "value": "SCHOOL-WIDE POSITIVE BEHAVIOUR FOR LEARNING TRAINING"
+                        },
+                        {
+                            "value": "Advisory and Consultancy Services"
+                        },
+                        {
+                            "value": "Recompete expiring contract"
+                        },
+                        {
+                            "value": "Open"
+                        },
+                        {
+                            "value": "SA Tenders and Contracts"
+                        },
+                        {
+                            "value": "Certain"
+                        },
+                        {
+                            "display": "01-Feb-27",
+                            "value": "2027-01-31T13:30:00Z"
+                        },
+                        {
+                            "value": "Initiating"
+                        }
+                    ],
+                    "href": "records/Activity%20Planning/15597?fromControl=Control1",
+                    "id": 15597
                 }
             ],
             "aggregates": []
