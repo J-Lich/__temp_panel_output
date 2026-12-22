@@ -67,9 +67,338 @@
                 "filter": true
             }
         ],
-        "totalRows": 1984,
+        "totalRows": 1987,
         "data": {
             "rows": [
+                {
+                    "values": [
+                        {
+                            "value": "PAR35984"
+                        },
+                        {
+                            "display": "22-Dec-2026",
+                            "value": "2026-12-22T04:52:42.38Z"
+                        },
+                        {
+                            "value": "Housing Trust"
+                        },
+                        {
+                            "value": "Housing Delivery"
+                        },
+                        {
+                            "value": "housingprocurement@sa.gov.au"
+                        },
+                        {
+                            "value": "Construction of 51 dwellings in Northern Metropolitan"
+                        },
+                        {
+                            "value": "Construction"
+                        },
+                        {
+                            "value": "New requirement"
+                        },
+                        {
+                            "value": "Limited"
+                        },
+                        {
+                            "value": "SA Tenders and Contracts"
+                        },
+                        {
+                            "value": "Probable"
+                        },
+                        {
+                            "display": "25-Feb-27",
+                            "value": "2027-02-24T13:30:00Z"
+                        },
+                        {
+                            "value": "Acquisition Planning"
+                        }
+                    ],
+                    "href": "records/Activity%20Planning/35984?fromControl=Control1",
+                    "id": 35984
+                },
+                {
+                    "values": [
+                        {
+                            "value": "PAR35983"
+                        },
+                        {
+                            "display": "22-Dec-2026",
+                            "value": "2026-12-22T04:48:40.673Z"
+                        },
+                        {
+                            "value": "Housing Trust"
+                        },
+                        {
+                            "value": "Housing Delivery"
+                        },
+                        {
+                            "value": "housingprocurement@sa.gov.au"
+                        },
+                        {
+                            "value": "Construction of 23 dwellings in Berri and Christie Downs"
+                        },
+                        {
+                            "value": "Construction"
+                        },
+                        {
+                            "value": "New requirement"
+                        },
+                        {
+                            "value": "Limited"
+                        },
+                        {
+                            "value": "SA Tenders and Contracts"
+                        },
+                        {
+                            "value": "Probable"
+                        },
+                        {
+                            "display": "25-Feb-27",
+                            "value": "2027-02-24T13:30:00Z"
+                        },
+                        {
+                            "value": "Acquisition Planning"
+                        }
+                    ],
+                    "href": "records/Activity%20Planning/35983?fromControl=Control1",
+                    "id": 35983
+                },
+                {
+                    "values": [
+                        {
+                            "value": "PAR35982"
+                        },
+                        {
+                            "display": "22-Dec-2026",
+                            "value": "2026-12-22T04:43:13.85Z"
+                        },
+                        {
+                            "value": "Housing Trust"
+                        },
+                        {
+                            "value": "Housing Delivery"
+                        },
+                        {
+                            "value": "housingprocurement@sa.gov.au"
+                        },
+                        {
+                            "value": "Construction of 7 dwellings in Mount Gambier"
+                        },
+                        {
+                            "value": "Construction"
+                        },
+                        {
+                            "value": "New requirement"
+                        },
+                        {
+                            "value": "Limited"
+                        },
+                        {
+                            "value": "SA Tenders and Contracts"
+                        },
+                        {
+                            "value": "Probable"
+                        },
+                        {
+                            "display": "25-Feb-27",
+                            "value": "2027-02-24T13:30:00Z"
+                        },
+                        {
+                            "value": "Acquisition Planning"
+                        }
+                    ],
+                    "href": "records/Activity%20Planning/35982?fromControl=Control1",
+                    "id": 35982
+                },
+                {
+                    "values": [
+                        {
+                            "value": "PAR35981"
+                        },
+                        {
+                            "display": "22-Dec-2026",
+                            "value": "2026-12-22T04:36:10.01Z"
+                        },
+                        {
+                            "value": "Housing Trust"
+                        },
+                        {
+                            "value": "Housing Delivery"
+                        },
+                        {
+                            "value": "housingprocurement@sa.gov.au"
+                        },
+                        {
+                            "value": "Construction of 51 dwellings in Port Lincoln, Port Augusta, Whyalla Stuart, Mount Gambier, Risdon Park South, and Wallaroo"
+                        },
+                        {
+                            "value": "Construction"
+                        },
+                        {
+                            "value": "New requirement"
+                        },
+                        {
+                            "value": "Limited"
+                        },
+                        {
+                            "value": "SA Tenders and Contracts"
+                        },
+                        {
+                            "value": "Probable"
+                        },
+                        {
+                            "display": "25-Feb-27",
+                            "value": "2027-02-24T13:30:00Z"
+                        },
+                        {
+                            "value": "Acquisition Planning"
+                        }
+                    ],
+                    "href": "records/Activity%20Planning/35981?fromControl=Control1",
+                    "id": 35981
+                },
+                {
+                    "values": [
+                        {
+                            "value": "PAR35979"
+                        },
+                        {
+                            "display": "22-Dec-2026",
+                            "value": "2026-12-22T04:29:13.222Z"
+                        },
+                        {
+                            "value": "Housing Trust"
+                        },
+                        {
+                            "value": "Housing Delivery"
+                        },
+                        {
+                            "value": "HousingProcurement@sa.gov.au"
+                        },
+                        {
+                            "value": "Construction of 23 dwellings in Noarlunga Downs and Seaton"
+                        },
+                        {
+                            "value": "Construction"
+                        },
+                        {
+                            "value": "New requirement"
+                        },
+                        {
+                            "value": "Limited"
+                        },
+                        {
+                            "value": "SA Tenders and Contracts"
+                        },
+                        {
+                            "value": "Probable"
+                        },
+                        {
+                            "display": "25-Feb-27",
+                            "value": "2027-02-24T13:30:00Z"
+                        },
+                        {
+                            "value": "Acquisition Planning"
+                        }
+                    ],
+                    "href": "records/Activity%20Planning/35979?fromControl=Control1",
+                    "id": 35979
+                },
+                {
+                    "values": [
+                        {
+                            "value": "PAR35968"
+                        },
+                        {
+                            "display": "22-Dec-2026",
+                            "value": "2026-12-22T00:28:27.85Z"
+                        },
+                        {
+                            "value": "Independent Commission Against Corruption"
+                        },
+                        {
+                            "value": "Corporate Services"
+                        },
+                        {
+                            "value": "procurement@icac.sa.gov.au"
+                        },
+                        {
+                            "value": "Secure File Document Sharing System"
+                        },
+                        {
+                            "value": "ICT Software and Technology"
+                        },
+                        {
+                            "value": "New requirement"
+                        },
+                        {
+                            "value": "Open"
+                        },
+                        {
+                            "value": "SA Tenders and Contracts"
+                        },
+                        {
+                            "value": "Almost Certain"
+                        },
+                        {
+                            "display": "22-Mar-27",
+                            "value": "2027-03-21T13:30:00Z"
+                        },
+                        {
+                            "value": "Initiating"
+                        }
+                    ],
+                    "href": "records/Activity%20Planning/35968?fromControl=Control1",
+                    "id": 35968
+                },
+                {
+                    "values": [
+                        {
+                            "value": "PAR35967"
+                        },
+                        {
+                            "display": "22-Dec-2026",
+                            "value": "2026-12-22T00:01:23.577Z"
+                        },
+                        {
+                            "value": "Infrastructure and Transport"
+                        },
+                        {
+                            "value": "People and Corporate Services"
+                        },
+                        {
+                            "value": "DIT.GoodsandServices@sa.gov.au"
+                        },
+                        {
+                            "value": "Cyber Operations Uplift"
+                        },
+                        {
+                            "value": "Human Resources and Staffing"
+                        },
+                        {
+                            "value": "New requirement"
+                        },
+                        {
+                            "value": "Direct Approach"
+                        },
+                        {
+                            "value": "SA Tenders and Contracts"
+                        },
+                        {
+                            "value": "Certain"
+                        },
+                        {
+                            "display": "04-Jan-27",
+                            "value": "2027-01-03T13:30:00Z"
+                        },
+                        {
+                            "value": "Initiating"
+                        }
+                    ],
+                    "href": "records/Activity%20Planning/35967?fromControl=Control1",
+                    "id": 35967
+                },
                 {
                     "values": [
                         {
@@ -2188,6 +2517,53 @@
                 {
                     "values": [
                         {
+                            "value": "PAR35797"
+                        },
+                        {
+                            "display": "04-Dec-2026",
+                            "value": "2026-12-04T01:01:31.831Z"
+                        },
+                        {
+                            "value": "Renewal SA"
+                        },
+                        {
+                            "value": "Residential Project Delivery and Assets - Office for Regional Housing"
+                        },
+                        {
+                            "value": "Duane.Mullooly@sa.gov.au"
+                        },
+                        {
+                            "value": "Kingscote \u2013 Modular Relocation - UrbanLux"
+                        },
+                        {
+                            "value": "Construction"
+                        },
+                        {
+                            "value": "New requirement"
+                        },
+                        {
+                            "value": "Direct Approach"
+                        },
+                        {
+                            "value": "Email"
+                        },
+                        {
+                            "value": "Probable"
+                        },
+                        {
+                            "display": "11-Jan-27",
+                            "value": "2027-01-10T13:30:00Z"
+                        },
+                        {
+                            "value": "Acquisition Planning"
+                        }
+                    ],
+                    "href": "records/Activity%20Planning/35797?fromControl=Control1",
+                    "id": 35797
+                },
+                {
+                    "values": [
+                        {
                             "value": "PAR35790"
                         },
                         {
@@ -4068,6 +4444,53 @@
                 {
                     "values": [
                         {
+                            "value": "PAR35705"
+                        },
+                        {
+                            "display": "25-Nov-2026",
+                            "value": "2026-11-25T03:21:46.525Z"
+                        },
+                        {
+                            "value": "Renewal SA"
+                        },
+                        {
+                            "value": "Residential Project Delivery and Assets - Residential Growth"
+                        },
+                        {
+                            "value": "jonathan.argent@sa.gov.au"
+                        },
+                        {
+                            "value": "Cultural Heritage Services"
+                        },
+                        {
+                            "value": "Advisory and Consultancy Services"
+                        },
+                        {
+                            "value": "New requirement"
+                        },
+                        {
+                            "value": "Direct Approach"
+                        },
+                        {
+                            "value": "Email"
+                        },
+                        {
+                            "value": "Almost Certain"
+                        },
+                        {
+                            "display": "11-Jan-27",
+                            "value": "2027-01-10T13:30:00Z"
+                        },
+                        {
+                            "value": "Acquisition Planning"
+                        }
+                    ],
+                    "href": "records/Activity%20Planning/35705?fromControl=Control1",
+                    "id": 35705
+                },
+                {
+                    "values": [
+                        {
                             "value": "PAR35699"
                         },
                         {
@@ -5478,6 +5901,53 @@
                 {
                     "values": [
                         {
+                            "value": "PAR35119"
+                        },
+                        {
+                            "display": "12-Nov-2026",
+                            "value": "2026-11-11T22:45:40.13Z"
+                        },
+                        {
+                            "value": "South Australian Ambulance Service"
+                        },
+                        {
+                            "value": "South Australian Ambulance Service"
+                        },
+                        {
+                            "value": "Health.SAASProcurementandContracts@sa.gov.au"
+                        },
+                        {
+                            "value": "Replace MedSTAR Digital Telehealth Network (DTN) - video conferencing equipment"
+                        },
+                        {
+                            "value": "Facilities and Building Management"
+                        },
+                        {
+                            "value": "New requirement"
+                        },
+                        {
+                            "value": "Limited"
+                        },
+                        {
+                            "value": "Email"
+                        },
+                        {
+                            "value": "Certain"
+                        },
+                        {
+                            "display": "01-Feb-27",
+                            "value": "2027-01-31T13:30:00Z"
+                        },
+                        {
+                            "value": "Initiating"
+                        }
+                    ],
+                    "href": "records/Activity%20Planning/35119?fromControl=Control1",
+                    "id": 35119
+                },
+                {
+                    "values": [
+                        {
                             "value": "PAR35118"
                         },
                         {
@@ -5709,53 +6179,6 @@
                     ],
                     "href": "records/Activity%20Planning/34640?fromControl=Control1",
                     "id": 34640
-                },
-                {
-                    "values": [
-                        {
-                            "value": "PAR34636"
-                        },
-                        {
-                            "display": "09-Nov-2026",
-                            "value": "2026-11-08T23:38:03.256Z"
-                        },
-                        {
-                            "value": "Energy and Mining"
-                        },
-                        {
-                            "value": "Regulation and Compliance"
-                        },
-                        {
-                            "value": "john.fitzgerald3@sa.gov.au"
-                        },
-                        {
-                            "value": "New Brukunga Acid Mine Water Treatment Plant Project"
-                        },
-                        {
-                            "value": "Advisory and Consultancy Services"
-                        },
-                        {
-                            "value": "New requirement"
-                        },
-                        {
-                            "value": "Open"
-                        },
-                        {
-                            "value": "Email"
-                        },
-                        {
-                            "value": "Probable"
-                        },
-                        {
-                            "display": "02-Feb-27",
-                            "value": "2027-02-01T13:30:00Z"
-                        },
-                        {
-                            "value": "Initiating"
-                        }
-                    ],
-                    "href": "records/Activity%20Planning/34636?fromControl=Control1",
-                    "id": 34636
                 },
                 {
                     "values": [
@@ -7230,7 +7653,7 @@
                             "value": "Infrastructure"
                         },
                         {
-                            "value": "education.procurmentunit@sa.gov.au"
+                            "value": "education.procurementunit@sa.gov.au"
                         },
                         {
                             "value": "Koonibba Aboriginal School - School Upgrade Fund\t\t\t\t\n"
@@ -7730,6 +8153,53 @@
                     ],
                     "href": "records/Activity%20Planning/34492?fromControl=Control1",
                     "id": 34492
+                },
+                {
+                    "values": [
+                        {
+                            "value": "PAR34489"
+                        },
+                        {
+                            "display": "22-Oct-2026",
+                            "value": "2026-10-21T23:15:43.251Z"
+                        },
+                        {
+                            "value": "South Australian Ambulance Service"
+                        },
+                        {
+                            "value": "South Australian Ambulance Service"
+                        },
+                        {
+                            "value": "Health.SAASProcurementandContracts@sa.gov.au"
+                        },
+                        {
+                            "value": "Service Level Agreement for use of GoodSAM Limited technology between SA Ambulance Service and GoodSAM Limited"
+                        },
+                        {
+                            "value": "ICT Software and Technology"
+                        },
+                        {
+                            "value": "New requirement"
+                        },
+                        {
+                            "value": "Direct Approach"
+                        },
+                        {
+                            "value": "Email"
+                        },
+                        {
+                            "value": ""
+                        },
+                        {
+                            "display": "31-Mar-27",
+                            "value": "2027-03-30T13:30:00Z"
+                        },
+                        {
+                            "value": "Initiating"
+                        }
+                    ],
+                    "href": "records/Activity%20Planning/34489?fromControl=Control1",
+                    "id": 34489
                 },
                 {
                     "values": [
@@ -12964,7 +13434,7 @@
                             "value": "ICT and Information Management"
                         },
                         {
-                            "value": ""
+                            "value": "DCPprocurement@sa.gov.au"
                         },
                         {
                             "value": "Electronic Document & Record Management - Recordpoint Licences"
@@ -12985,8 +13455,8 @@
                             "value": "Probable"
                         },
                         {
-                            "display": "",
-                            "value": null
+                            "display": "22-Mar-27",
+                            "value": "2027-03-21T13:30:00Z"
                         },
                         {
                             "value": "Initiating"
@@ -13079,8 +13549,8 @@
                             "value": "Probable"
                         },
                         {
-                            "display": "29-Dec-26",
-                            "value": "2026-12-28T13:30:00Z"
+                            "display": "22-Mar-27",
+                            "value": "2027-03-21T13:30:00Z"
                         },
                         {
                             "value": "Initiating"
@@ -13173,8 +13643,8 @@
                             "value": "Probable"
                         },
                         {
-                            "display": "29-Dec-26",
-                            "value": "2026-12-28T13:30:00Z"
+                            "display": "22-Mar-27",
+                            "value": "2027-03-21T13:30:00Z"
                         },
                         {
                             "value": "Initiating"
@@ -13220,8 +13690,8 @@
                             "value": "Probable"
                         },
                         {
-                            "display": "29-Dec-26",
-                            "value": "2026-12-28T13:30:00Z"
+                            "display": "22-Mar-27",
+                            "value": "2027-03-21T13:30:00Z"
                         },
                         {
                             "value": "Initiating"
@@ -13314,8 +13784,8 @@
                             "value": "Probable"
                         },
                         {
-                            "display": "",
-                            "value": null
+                            "display": "01-Sep-27",
+                            "value": "2027-08-31T14:30:00Z"
                         },
                         {
                             "value": "Initiating"
@@ -17980,53 +18450,6 @@
                 {
                     "values": [
                         {
-                            "value": "PAR31684"
-                        },
-                        {
-                            "display": "03-Aug-2026",
-                            "value": "2026-08-03T06:05:08.503Z"
-                        },
-                        {
-                            "value": "Human Services"
-                        },
-                        {
-                            "value": "Community and Partnerships - Community Programs and Partnerships (DHS > ESI > CP > CPP)"
-                        },
-                        {
-                            "value": "dhsprocurementcontracts@sa.gov.au"
-                        },
-                        {
-                            "value": "Food Security Investment"
-                        },
-                        {
-                            "value": "Healthcare and Community Services"
-                        },
-                        {
-                            "value": "Recompete expiring contract"
-                        },
-                        {
-                            "value": "Direct Approach"
-                        },
-                        {
-                            "value": ""
-                        },
-                        {
-                            "value": "Almost Certain"
-                        },
-                        {
-                            "display": "01-Nov-26",
-                            "value": "2026-10-31T13:30:00Z"
-                        },
-                        {
-                            "value": "Acquisition Planning"
-                        }
-                    ],
-                    "href": "records/Activity%20Planning/31684?fromControl=Control1",
-                    "id": 31684
-                },
-                {
-                    "values": [
-                        {
                             "value": "PAR31681"
                         },
                         {
@@ -18117,53 +18540,6 @@
                     ],
                     "href": "records/Activity%20Planning/31674?fromControl=Control1",
                     "id": 31674
-                },
-                {
-                    "values": [
-                        {
-                            "value": "PAR31661"
-                        },
-                        {
-                            "display": "30-Jul-2026",
-                            "value": "2026-07-30T04:39:29.227Z"
-                        },
-                        {
-                            "value": "Human Services"
-                        },
-                        {
-                            "value": "Disability Services - Disability Services (DHS > DSS > DS > DS)"
-                        },
-                        {
-                            "value": "dhsprocurementcontracts@sa.gov.au"
-                        },
-                        {
-                            "value": "Medication Management Platform"
-                        },
-                        {
-                            "value": "ICT Software and Technology"
-                        },
-                        {
-                            "value": "New requirement"
-                        },
-                        {
-                            "value": "Direct Approach"
-                        },
-                        {
-                            "value": "Email"
-                        },
-                        {
-                            "value": "Almost Certain"
-                        },
-                        {
-                            "display": "02-Aug-26",
-                            "value": "2026-08-01T14:30:00Z"
-                        },
-                        {
-                            "value": "Acquisition Planning"
-                        }
-                    ],
-                    "href": "records/Activity%20Planning/31661?fromControl=Control1",
-                    "id": 31661
                 },
                 {
                     "values": [
@@ -22761,8 +23137,8 @@
                             "value": "Probable"
                         },
                         {
-                            "display": "01-Oct-26",
-                            "value": "2026-09-30T14:30:00Z"
+                            "display": "22-Mar-27",
+                            "value": "2027-03-21T13:30:00Z"
                         },
                         {
                             "value": "Initiating"
@@ -22799,7 +23175,7 @@
                             "value": "Recompete expiring contract"
                         },
                         {
-                            "value": "Limited"
+                            "value": "Direct Approach"
                         },
                         {
                             "value": "SA Tenders and Contracts"
@@ -22808,8 +23184,8 @@
                             "value": "Probable"
                         },
                         {
-                            "display": "01-Oct-26",
-                            "value": "2026-09-30T14:30:00Z"
+                            "display": "22-Mar-27",
+                            "value": "2027-03-21T13:30:00Z"
                         },
                         {
                             "value": "Initiating"
@@ -22855,8 +23231,8 @@
                             "value": "Probable"
                         },
                         {
-                            "display": "01-Oct-26",
-                            "value": "2026-09-30T14:30:00Z"
+                            "display": "22-Mar-27",
+                            "value": "2027-03-21T13:30:00Z"
                         },
                         {
                             "value": "Initiating"
@@ -22996,8 +23372,8 @@
                             "value": "Probable"
                         },
                         {
-                            "display": "01-Oct-26",
-                            "value": "2026-09-30T14:30:00Z"
+                            "display": "22-Mar-27",
+                            "value": "2027-03-21T13:30:00Z"
                         },
                         {
                             "value": "Initiating"
@@ -23043,8 +23419,8 @@
                             "value": "Probable"
                         },
                         {
-                            "display": "01-Oct-26",
-                            "value": "2026-09-30T14:30:00Z"
+                            "display": "22-Mar-27",
+                            "value": "2027-03-21T13:30:00Z"
                         },
                         {
                             "value": "Initiating"
@@ -23193,382 +23569,6 @@
                     ],
                     "href": "records/Activity%20Planning/30913?fromControl=Control1",
                     "id": 30913
-                },
-                {
-                    "values": [
-                        {
-                            "value": "PAR30912"
-                        },
-                        {
-                            "display": "29-Jun-2026",
-                            "value": "2026-06-28T23:16:27.156Z"
-                        },
-                        {
-                            "value": "Child Protection"
-                        },
-                        {
-                            "value": "ICT and Information Management"
-                        },
-                        {
-                            "value": "DCPprocurement@sa.gov.au"
-                        },
-                        {
-                            "value": "VPN Licences"
-                        },
-                        {
-                            "value": "ICT Software and Technology"
-                        },
-                        {
-                            "value": "Recompete expiring contract"
-                        },
-                        {
-                            "value": "Limited"
-                        },
-                        {
-                            "value": "SA Tenders and Contracts"
-                        },
-                        {
-                            "value": "Certain"
-                        },
-                        {
-                            "display": "17-Jan-27",
-                            "value": "2027-01-16T13:30:00Z"
-                        },
-                        {
-                            "value": "Initiating"
-                        }
-                    ],
-                    "href": "records/Activity%20Planning/30912?fromControl=Control1",
-                    "id": 30912
-                },
-                {
-                    "values": [
-                        {
-                            "value": "PAR30911"
-                        },
-                        {
-                            "display": "29-Jun-2026",
-                            "value": "2026-06-28T23:16:17.557Z"
-                        },
-                        {
-                            "value": "Child Protection"
-                        },
-                        {
-                            "value": "ICT and Information Management"
-                        },
-                        {
-                            "value": "DCPprocurement@sa.gov.au"
-                        },
-                        {
-                            "value": "Document Automation Procession Tool"
-                        },
-                        {
-                            "value": "ICT Software and Technology"
-                        },
-                        {
-                            "value": "New requirement"
-                        },
-                        {
-                            "value": "Limited"
-                        },
-                        {
-                            "value": "SA Tenders and Contracts"
-                        },
-                        {
-                            "value": "Probable"
-                        },
-                        {
-                            "display": "01-Jul-26",
-                            "value": "2026-06-30T14:30:00Z"
-                        },
-                        {
-                            "value": "Initiating"
-                        }
-                    ],
-                    "href": "records/Activity%20Planning/30911?fromControl=Control1",
-                    "id": 30911
-                },
-                {
-                    "values": [
-                        {
-                            "value": "PAR30910"
-                        },
-                        {
-                            "display": "29-Jun-2026",
-                            "value": "2026-06-28T23:16:06.365Z"
-                        },
-                        {
-                            "value": "Child Protection"
-                        },
-                        {
-                            "value": "ICT and Information Management"
-                        },
-                        {
-                            "value": "DCPprocurement@sa.gov.au"
-                        },
-                        {
-                            "value": "SEIM solution"
-                        },
-                        {
-                            "value": "ICT Software and Technology"
-                        },
-                        {
-                            "value": "New requirement"
-                        },
-                        {
-                            "value": "Limited"
-                        },
-                        {
-                            "value": "SA Tenders and Contracts"
-                        },
-                        {
-                            "value": "Probable"
-                        },
-                        {
-                            "display": "01-Oct-26",
-                            "value": "2026-09-30T14:30:00Z"
-                        },
-                        {
-                            "value": "Initiating"
-                        }
-                    ],
-                    "href": "records/Activity%20Planning/30910?fromControl=Control1",
-                    "id": 30910
-                },
-                {
-                    "values": [
-                        {
-                            "value": "PAR30909"
-                        },
-                        {
-                            "display": "29-Jun-2026",
-                            "value": "2026-06-28T23:15:58.312Z"
-                        },
-                        {
-                            "value": "Child Protection"
-                        },
-                        {
-                            "value": "ICT and Information Management"
-                        },
-                        {
-                            "value": "DCPprocurement@sa.gov.au"
-                        },
-                        {
-                            "value": "Secure Printing "
-                        },
-                        {
-                            "value": "ICT Software and Technology"
-                        },
-                        {
-                            "value": "New requirement"
-                        },
-                        {
-                            "value": "Limited"
-                        },
-                        {
-                            "value": "SA Tenders and Contracts"
-                        },
-                        {
-                            "value": "Probable"
-                        },
-                        {
-                            "display": "01-Jul-26",
-                            "value": "2026-06-30T14:30:00Z"
-                        },
-                        {
-                            "value": "Initiating"
-                        }
-                    ],
-                    "href": "records/Activity%20Planning/30909?fromControl=Control1",
-                    "id": 30909
-                },
-                {
-                    "values": [
-                        {
-                            "value": "PAR30908"
-                        },
-                        {
-                            "display": "29-Jun-2026",
-                            "value": "2026-06-28T23:15:49.639Z"
-                        },
-                        {
-                            "value": "Child Protection"
-                        },
-                        {
-                            "value": "ICT and Information Management"
-                        },
-                        {
-                            "value": "DCPprocurement@sa.gov.au"
-                        },
-                        {
-                            "value": "Automation Implementation Services"
-                        },
-                        {
-                            "value": "ICT Software and Technology"
-                        },
-                        {
-                            "value": "New requirement"
-                        },
-                        {
-                            "value": "Open"
-                        },
-                        {
-                            "value": "SA Tenders and Contracts"
-                        },
-                        {
-                            "value": "Probable"
-                        },
-                        {
-                            "display": "01-Oct-26",
-                            "value": "2026-09-30T14:30:00Z"
-                        },
-                        {
-                            "value": "Initiating"
-                        }
-                    ],
-                    "href": "records/Activity%20Planning/30908?fromControl=Control1",
-                    "id": 30908
-                },
-                {
-                    "values": [
-                        {
-                            "value": "PAR30906"
-                        },
-                        {
-                            "display": "29-Jun-2026",
-                            "value": "2026-06-28T23:03:30.605Z"
-                        },
-                        {
-                            "value": "Child Protection"
-                        },
-                        {
-                            "value": "Commissioning Procurement and Contracting "
-                        },
-                        {
-                            "value": ""
-                        },
-                        {
-                            "value": "Venue Hire - 8 week Induction Program"
-                        },
-                        {
-                            "value": "Healthcare and Community Services"
-                        },
-                        {
-                            "value": "Recompete expiring contract"
-                        },
-                        {
-                            "value": "Limited"
-                        },
-                        {
-                            "value": "SA Tenders and Contracts"
-                        },
-                        {
-                            "value": "Almost Certain"
-                        },
-                        {
-                            "display": "01-Sep-26",
-                            "value": "2026-08-31T14:30:00Z"
-                        },
-                        {
-                            "value": "Initiating"
-                        }
-                    ],
-                    "href": "records/Activity%20Planning/30906?fromControl=Control1",
-                    "id": 30906
-                },
-                {
-                    "values": [
-                        {
-                            "value": "PAR30905"
-                        },
-                        {
-                            "display": "29-Jun-2026",
-                            "value": "2026-06-28T23:03:20.644Z"
-                        },
-                        {
-                            "value": "Child Protection"
-                        },
-                        {
-                            "value": "Commissioning Procurement and Contracting "
-                        },
-                        {
-                            "value": ""
-                        },
-                        {
-                            "value": "Venue Hire - Cultural Training"
-                        },
-                        {
-                            "value": "Healthcare and Community Services"
-                        },
-                        {
-                            "value": "Recompete expiring contract"
-                        },
-                        {
-                            "value": "Limited"
-                        },
-                        {
-                            "value": "SA Tenders and Contracts"
-                        },
-                        {
-                            "value": "Almost Certain"
-                        },
-                        {
-                            "display": "01-Feb-27",
-                            "value": "2027-01-31T13:30:00Z"
-                        },
-                        {
-                            "value": "Initiating"
-                        }
-                    ],
-                    "href": "records/Activity%20Planning/30905?fromControl=Control1",
-                    "id": 30905
-                },
-                {
-                    "values": [
-                        {
-                            "value": "PAR30901"
-                        },
-                        {
-                            "display": "26-Jun-2026",
-                            "value": "2026-06-26T05:06:28.085Z"
-                        },
-                        {
-                            "value": "Infrastructure and Transport"
-                        },
-                        {
-                            "value": "Transport Strategy and Planning"
-                        },
-                        {
-                            "value": "dit.goodsandservices@sa.gov.au"
-                        },
-                        {
-                            "value": "Main North Road: Gepps Cross to Salisbury"
-                        },
-                        {
-                            "value": "Construction"
-                        },
-                        {
-                            "value": "New requirement"
-                        },
-                        {
-                            "value": "Limited"
-                        },
-                        {
-                            "value": "Email"
-                        },
-                        {
-                            "value": "Probable"
-                        },
-                        {
-                            "display": "08-Jul-26",
-                            "value": "2026-07-07T14:30:00Z"
-                        },
-                        {
-                            "value": "Initiating"
-                        }
-                    ],
-                    "href": "records/Activity%20Planning/30901?fromControl=Control1",
-                    "id": 30901
                 }
             ],
             "aggregates": []
